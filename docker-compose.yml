@@ -1,0 +1,70 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: auron-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-auron}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-auron}
+      POSTGRES_DB: ${POSTGRES_DB:-auron}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-auron} -d ${POSTGRES_DB:-auron}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  rust-core:
+    build:
+      context: .
+      dockerfile: Containerfile
+      target: rust-core
+    container_name: auron-rust-core
+    ports:
+      - "8080:8080"
+    environment:
+      RUST_LOG: info
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8080/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: .
+      dockerfile: Containerfile
+      target: backend
+    container_name: auron-backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql://auron:auron@postgres:5432/auron}
+      RUST_CORE_URL: ${RUST_CORE_URL:-http://rust-core:8080}
+    depends_on:
+      postgres:
+        condition: service_healthy
+      rust-core:
+        condition: service_started
+    volumes:
+      - ./samples:/app/samples:ro
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Containerfile
+      target: frontend
+    container_name: auron-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:

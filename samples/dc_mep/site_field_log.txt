@@ -1,0 +1,4 @@
+SITE FIELD LOG - CHENNAI DC-02
+Day 1: Outdoor MV switchgear pad poured. Confirmed IP65 weatherproof rating mandatory.
+Day 2: Access gate measured at 3.2m; craneage cannot enter site. Vendors excluding unloading/rigging are non-compliant.
+Day 3: Requested Vendor A to submit revised V2 fixing IP54 deviation and PDU arithmetic error.

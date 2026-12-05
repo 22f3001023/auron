@@ -1,0 +1,2 @@
+Site Engineer Voice Memo (Transcript):
+"We just walked the Chennai DC-02 pad. The 11kV switchgear sits outdoors exposed to coastal monsoon, so IP65 is non-negotiable—reject any IP54 quote. Also, the east access gate is only 3.2 meters wide with overhead cable trays, meaning no mobile crane can enter. Whoever wins must include manual gantry/skid rigging."
