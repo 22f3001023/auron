@@ -5,6 +5,7 @@ import os
 from pathlib import Path
 from typing import Any, Optional
 
+from app.portkey_client import build_portkey_client
 from app.schemas import Citation, SiteConstraint
 
 
@@ -14,20 +15,7 @@ class Track2SiteSpecialist:
     """
 
     def __init__(self, portkey_client: Optional[Any] = None) -> None:
-        self.client = portkey_client or self._build_portkey_client()
-
-    @staticmethod
-    def _build_portkey_client() -> Optional[Any]:
-        api_key = os.getenv("PORTKEY_API_KEY")
-        virtual_key = os.getenv("PORTKEY_OPENAI_VIRTUAL_KEY")
-        if not api_key:
-            return None
-        try:
-            from portkey_ai import Portkey
-
-            return Portkey(api_key=api_key, virtual_key=virtual_key)
-        except Exception:
-            return None
+        self.client = portkey_client or build_portkey_client()
 
     async def process_evidence(self, file_path: str) -> list[SiteConstraint]:
         path = Path(file_path)
@@ -40,41 +28,47 @@ class Track2SiteSpecialist:
 
     async def _analyze_photo(self, path: Path) -> list[SiteConstraint]:
         if self.client and path.exists():
-            b64 = base64.b64encode(path.read_bytes()).decode("ascii")
-            resp = self.client.chat.completions.create(
-                model="gpt-4o",
-                messages=[
-                    {
-                        "role": "user",
-                        "content": [
-                            {
-                                "type": "text",
-                                "text": "Extract construction site constraints (access, crane, clearance, power, safety) from this site photo.",
-                            },
-                            {
-                                "type": "image_url",
-                                "image_url": {"url": f"data:image/jpeg;base64,{b64}"},
-                            },
-                        ],
-                    }
-                ],
-            )
-            text = resp.choices[0].message.content or ""
-            return [
-                SiteConstraint(
-                    category="access",
-                    description=text.strip(),
-                    severity="high",
-                    citations=[
-                        Citation(
-                            source_file=path.name,
-                            source_type="photo",
-                            snippet=text[:200],
-                            confidence=0.9,
-                        )
+            try:
+                b64 = base64.b64encode(path.read_bytes()).decode("ascii")
+                resp = self.client.chat.completions.create(
+                    model=os.getenv(
+                        "PORTKEY_VISION_MODEL",
+                        "@vertexai-aifoundry-global-001/gemini-4-hydrogen",
+                    ),
+                    messages=[
+                        {
+                            "role": "user",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Extract construction site constraints (access, crane, clearance, power, safety) from this site photo.",
+                                },
+                                {
+                                    "type": "image_url",
+                                    "image_url": {"url": f"data:image/jpeg;base64,{b64}"},
+                                },
+                            ],
+                        }
                     ],
                 )
-            ]
+                text = resp.choices[0].message.content or ""
+                return [
+                    SiteConstraint(
+                        category="access",
+                        description=text.strip(),
+                        severity="high",
+                        citations=[
+                            Citation(
+                                source_file=path.name,
+                                source_type="photo",
+                                snippet=text[:200],
+                                confidence=0.9,
+                            )
+                        ],
+                    )
+                ]
+            except Exception:
+                pass
 
         return [
             SiteConstraint(
@@ -125,7 +119,19 @@ class Track2SiteSpecialist:
         ]
 
     async def _parse_log(self, path: Path) -> list[SiteConstraint]:
-        text = path.read_text(encoding="utf-8", errors="replace") if path.exists() else f"Log {path.name}"
+        if path.suffix.lower() == ".docx" and path.exists():
+            import xml.etree.ElementTree as ET
+            import zipfile
+
+            try:
+                with zipfile.ZipFile(str(path)) as zf:
+                    xml_bytes = zf.read("word/document.xml")
+                root = ET.fromstring(xml_bytes)
+                text = "\n".join("".join(p.itertext()) for p in root.iter() if p.tag.endswith("}p"))
+            except Exception:
+                text = f"DOCX {path.name}"
+        else:
+            text = path.read_text(encoding="utf-8", errors="replace") if path.exists() else f"Log {path.name}"
         constraints: list[SiteConstraint] = []
         for idx, line in enumerate(text.splitlines(), start=1):
             stripped = line.strip()

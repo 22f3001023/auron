@@ -6,11 +6,13 @@ import {
   ArrowDownRight,
   ArrowRight,
   Camera,
+  Download,
   FileSearch,
   FileText,
   Mic,
   Table2,
 } from "lucide-react";
+import { getReportPdfUrl } from "@/lib/api";
 import { AuditStatus, Workspace } from "@/types/auron";
 
 interface InspectorDrawerProps {
@@ -91,13 +93,25 @@ export function InspectorDrawer({ workspace, isOpen }: InspectorDrawerProps) {
       <div className="flex-1 overflow-y-auto p-4">
         {activeTab === "matrix" && (
           <div className="space-y-3">
-            <div className="flex items-center justify-between">
-              <h2 className="text-xs font-semibold uppercase tracking-wider text-zinc-400">
-                Leveled Bid Matrix ({workspace.bidMatrix.length})
-              </h2>
-              <span className="text-[11px] text-zinc-500">
-                Raw → Landed Rank
-              </span>
+            <div className="flex items-center justify-between gap-2">
+              <div>
+                <h2 className="text-xs font-semibold uppercase tracking-wider text-zinc-400">
+                  Leveled Bid Matrix ({workspace.bidMatrix.length})
+                </h2>
+                <span className="text-[11px] text-zinc-500">
+                  Raw → Landed Rank
+                </span>
+              </div>
+              <a
+                href={getReportPdfUrl(workspace.sampleId)}
+                target="_blank"
+                rel="noopener noreferrer"
+                download
+                className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-1 text-[11px] font-medium text-emerald-300 transition hover:bg-emerald-500/20"
+              >
+                <Download className="h-3 w-3" />
+                Download Audit PDF
+              </a>
             </div>
 
             {workspace.bidMatrix.map((row) => {

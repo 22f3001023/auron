@@ -175,10 +175,134 @@ def test_copilot_chat_grounded() -> None:
 async def _test_copilot_chat_grounded() -> None:
     ws = Workspace(name="Grounded Chat")
     copilot = CopilotChat()
+    import json
+
     tokens = []
     async for chunk in copilot.stream_response(ws, "What is the status?"):
         if chunk["event"] == "token":
-            tokens.append(chunk["data"])
+            try:
+                tokens.append(json.loads(chunk["data"])["token"])
+            except Exception:
+                tokens.append(chunk["data"])
     reply = "".join(tokens).strip()
     assert "Grounded Chat" in reply
     assert len(ws.chat_history) == 2
+
+
+def test_portkey_client_uses_redirect_url(monkeypatch: pytest.MonkeyPatch) -> None:
+    from app.portkey_client import build_portkey_client
+
+    monkeypatch.setenv("PORTKEY_API_KEY", "pk-test-key")
+    monkeypatch.setenv("PORTKEY_REDIRECT_URL", "https://custom-gateway.example.com/v1")
+    monkeypatch.delenv("PORTKEY_BASE_URL", raising=False)
+    monkeypatch.delenv("SSL_CERT_FILE", raising=False)
+
+    client = build_portkey_client()
+
+
+def test_excel_header_footer_rejection(tmp_path: Path) -> None:
+    asyncio.run(_test_excel_header_footer_rejection(tmp_path))
+
+
+async def _test_excel_header_footer_rejection(tmp_path: Path) -> None:
+    import openpyxl
+
+    # 1. Valid BOQ with title banner, header row, data row, and footer/terms rows
+    wb = openpyxl.Workbook()
+    ws_xl = wb.active
+    ws_xl.append(["ACME STEEL QUOTATION"])
+    ws_xl.append(["Item No", "Description", "Quantity", "Unit", "Unit Price", "Total"])
+    ws_xl.append([1, "TMT Rebar 16mm", 5000, "kg", 62, 310000])
+    ws_xl.append(["Subtotal", "", "", "", "", 310000])
+    ws_xl.append(["Terms & Conditions: Ex-Works Pune, 18% GST extra"])
+    boq_path = tmp_path / "vendor_boq.xlsx"
+    wb.save(boq_path)
+
+    track3 = Track3QuoteSpecialist()
+    quote = await track3.parse_quote(str(boq_path))
+    assert len(quote.line_items) == 1
+    assert quote.line_items[0].description == "TMT Rebar 16mm"
+    assert not any("item no" in item.description.lower() for item in quote.line_items)
+    assert not any("subtotal" in item.description.lower() for item in quote.line_items)
+
+    # 2. Unrelated workbook (no BOQ columns) should be rejected / yield 0 line items
+    wb_bad = openpyxl.Workbook()
+    ws_bad = wb_bad.active
+    ws_bad.append(["Employee Name", "Department", "Badge"])
+    ws_bad.append(["Alice", "Engineering", "E101"])
+    bad_path = tmp_path / "unrelated.xlsx"
+    wb_bad.save(bad_path)
+
+    with pytest.raises(ValueError, match="Unrelated workbook"):
+        await track3.parse_quote(str(bad_path))
+
+
+def test_pdf_deterministic_parsing(tmp_path: Path) -> None:
+    asyncio.run(_test_pdf_deterministic_parsing(tmp_path))
+
+
+async def _test_pdf_deterministic_parsing(tmp_path: Path) -> None:
+    fitz = pytest.importorskip("fitz")
+
+    doc = fitz.open()
+    page = doc.new_page()
+    page.insert_text(
+        (50, 50),
+        "Vendor: Beta MEP Solutions\n"
+        "1 | Busbar Trunking 3200A | 120 | m | 4500 | 540000\n"
+        "2 | Precision Cooling Unit | 4 | nos | 250000 | 1000000\n"
+        "Terms: Ex-Works Chennai, GST 18% extra\n",
+    )
+    pdf_path = tmp_path / "beta_quote.pdf"
+    doc.save(pdf_path)
+    doc.close()
+
+    track3 = Track3QuoteSpecialist()
+    quote = await track3.parse_quote(str(pdf_path))
+    assert len(quote.line_items) >= 2
+    descriptions = [item.description for item in quote.line_items]
+    assert any("Busbar Trunking" in d for d in descriptions)
+
+
+def test_track1_decompose_goal() -> None:
+    ws = Workspace(name="Track 1 Goal Test")
+    nodes = Planner().decompose_goal(ws, "Verify site safety and crane readiness before heavy lift")
+    assert len(nodes) >= 3
+    assert any(n.status == NodeStatus.PENDING for n in nodes.values())
+    assert len(ws.dag_nodes) == len(nodes)
+
+
+def test_pdf_report_generation(tmp_path: Path) -> None:
+    asyncio.run(_test_pdf_report_generation(tmp_path))
+
+
+async def _test_pdf_report_generation(tmp_path: Path) -> None:
+    pytest.importorskip("fitz")
+    from app.report_pdf import generate_audit_pdf
+
+    store = CheckpointStore(base_dir=str(tmp_path))
+    ws = Workspace(
+        name="PDF Report Site",
+        site_evidence_files=["site_log.txt"],
+        vendor_quote_files=["v1.pdf"],
+    )
+    Planner().decompose(ws)
+    track2 = Track2SiteSpecialist()
+    track2.process_evidence = AsyncMock(
+        return_value=[SiteConstraint(category="access", description="Gate 3.5m")]
+    )
+    track3 = Track3QuoteSpecialist()
+    track3.parse_quote = AsyncMock(
+        return_value=VendorQuote(
+            vendor_name="Vendor A",
+            source_file="v1.pdf",
+            line_items=[QuoteLineItem(description="Steel", quantity=10, unit="MT", unit_price=1000, total_price=10000)],
+        )
+    )
+    executor = DagExecutor(store, track2=track2, track3=track3)
+    await executor.execute(ws)
+
+    pdf_bytes = generate_audit_pdf(ws)
+    assert isinstance(pdf_bytes, (bytes, bytearray))
+    assert pdf_bytes[:5] == b"%PDF-"
+    assert len(pdf_bytes) > 500

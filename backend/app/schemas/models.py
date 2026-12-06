@@ -140,6 +140,7 @@ class ChatMessage(BaseModel):
 
 class Workspace(BaseModel):
     workspace_id: str = Field(default_factory=lambda: new_id("ws"))
+    sample_id: Optional[str] = None
     name: str
     project_type: str = "commercial_construction"
     created_at: datetime = Field(default_factory=utc_now)
@@ -151,4 +152,5 @@ class Workspace(BaseModel):
     vendor_quotes: list[VendorQuote] = Field(default_factory=list)
     audit_report: Optional[AuditReport] = None
     chat_history: list[ChatMessage] = Field(default_factory=list)
+    telemetry_logs: list[dict[str, Any]] = Field(default_factory=list)
 

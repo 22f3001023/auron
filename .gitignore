@@ -12,3 +12,5 @@ __pycache__/
 dist/
 build/
 .DS_Store
+.amber_checkpoints/
+.amber_uploads/

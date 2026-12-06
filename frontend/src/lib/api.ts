@@ -9,7 +9,7 @@ export async function fetchWorkspaceWithFallback(
 ): Promise<{ workspace: Workspace; isLiveBackend: boolean }> {
   try {
     const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 1500);
+    const timeout = setTimeout(() => controller.abort(), 5000);
     const res = await fetch(`${API_BASE}/workspaces/${sampleId}`, {
       signal: controller.signal,
     });
@@ -24,7 +24,68 @@ export async function fetchWorkspaceWithFallback(
   return { workspace: SAMPLE_WORKSPACES[sampleId], isLiveBackend: false };
 }
 
-export async function streamCopilotResponse(
+export async function uploadWorkspaceFiles(
+  sampleId: SampleId,
+  files: File[]
+): Promise<Workspace | null> {
+  try {
+    const formData = new FormData();
+    for (const file of files) {
+      formData.append("files", file);
+    }
+    const res = await fetch(`${API_BASE}/workspaces/${sampleId}/upload`, {
+      method: "POST",
+      body: formData,
+    });
+    if (res.ok) {
+      return await res.json();
+    }
+  } catch {
+    // Ignore and let caller handle fallback
+  }
+  return null;
+}
+
+export function getReportPdfUrl(sampleId: SampleId): string {
+  return `${API_BASE}/workspaces/${sampleId}/report.pdf`;
+}
+
+export async function runPlainEnglishGoal(
+  sampleId: SampleId,
+  goal: string
+): Promise<Workspace | null> {
+  try {
+    const res = await fetch(`${API_BASE}/workspaces/${sampleId}/plan-goal`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ goal }),
+    });
+    if (res.ok) {
+      return await res.json();
+    }
+  } catch {
+    // Ignore and let caller handle fallback
+  }
+  return null;
+}
+
+export async function resumeWorkspacePlan(
+  sampleId: SampleId
+): Promise<Workspace | null> {
+  try {
+    const res = await fetch(`${API_BASE}/workspaces/${sampleId}/resume`, {
+      method: "POST",
+    });
+    if (res.ok) {
+      return await res.json();
+    }
+  } catch {
+    // Ignore and let caller handle fallback
+  }
+  return null;
+}
+
+export async function streamOrchestratorResponse(
   prompt: string,
   workspace: Workspace,
   onToken: (token: string) => void,
@@ -32,7 +93,7 @@ export async function streamCopilotResponse(
 ): Promise<void> {
   try {
     const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 2000);
+    const timeout = setTimeout(() => controller.abort(), 15000);
     const res = await fetch(`${API_BASE}/chat/stream`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -58,6 +119,15 @@ export async function streamCopilotResponse(
             if (payload === "[DONE]") {
               onDone();
               return;
+            }
+            try {
+              const parsed = JSON.parse(payload);
+              if (parsed && typeof parsed.token === "string") {
+                onToken(parsed.token);
+                continue;
+              }
+            } catch {
+              // Plain text fallback
             }
             onToken(payload);
           }

@@ -5,6 +5,7 @@ import {
   Bot,
   PanelRightClose,
   PanelRightOpen,
+  Paperclip,
   Send,
   Sparkles,
   User,
@@ -19,10 +20,12 @@ interface ChatCenterProps {
   dagNodes: PlanDagNode[];
   isStreaming: boolean;
   isSimulatingCrash: boolean;
+  isRunningGoal: boolean;
   isInspectorOpen: boolean;
   onToggleInspector: () => void;
   onSendMessage: (prompt: string) => void;
   onSimulateCrashResume: () => void;
+  onRunTrack1Goal: () => void;
   onFilesUploaded: (files: File[]) => void;
 }
 
@@ -32,20 +35,85 @@ const QUICK_PROMPTS = [
   "Summarize Track 2 site constraints",
 ];
 
+function renderInline(text: string): React.ReactNode {
+  return text.split(/(\*\*[^*]+\*\*|`[^`]+`)/g).map((part, i) => {
+    if (part.startsWith("**") && part.endsWith("**")) {
+      return (
+        <strong key={i} className="font-semibold text-zinc-100">
+          {part.slice(2, -2)}
+        </strong>
+      );
+    }
+    if (part.startsWith("`") && part.endsWith("`")) {
+      return (
+        <code
+          key={i}
+          className="rounded bg-zinc-800/90 px-1.5 py-0.5 font-mono text-xs text-emerald-300"
+        >
+          {part.slice(1, -1)}
+        </code>
+      );
+    }
+    return <React.Fragment key={i}>{part}</React.Fragment>;
+  });
+}
+
+function renderFormattedContent(content: string): React.ReactNode {
+  const segments = content.split(/(```[\s\S]*?```)/g);
+  return segments.map((seg, segIdx) => {
+    if (seg.startsWith("```") && seg.endsWith("```")) {
+      const inner = seg.slice(3, -3).replace(/^[a-zA-Z0-9_-]+\n/, "");
+      return (
+        <pre
+          key={`code-${segIdx}`}
+          className="my-2 overflow-x-auto rounded-lg border border-zinc-800 bg-zinc-900/90 p-3 font-mono text-xs leading-relaxed text-emerald-200"
+        >
+          <code>{inner}</code>
+        </pre>
+      );
+    }
+
+    return seg.split("\n").map((line, lineIdx) => {
+      const trimmed = line.trim();
+      const isBullet = trimmed.startsWith("- ") || trimmed.startsWith("* ");
+      const text = isBullet ? trimmed.slice(2) : line;
+      const parts = renderInline(text);
+
+      if (isBullet) {
+        return (
+          <div key={`${segIdx}-${lineIdx}`} className="flex gap-2 pl-1">
+            <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400/80" />
+            <span className="flex-1">{parts}</span>
+          </div>
+        );
+      }
+
+      if (!trimmed) {
+        return <div key={`${segIdx}-${lineIdx}`} className="h-2" />;
+      }
+
+      return <div key={`${segIdx}-${lineIdx}`}>{parts}</div>;
+    });
+  });
+}
+
 export function ChatCenter({
   workspace,
   messages,
   dagNodes,
   isStreaming,
   isSimulatingCrash,
+  isRunningGoal,
   isInspectorOpen,
   onToggleInspector,
   onSendMessage,
   onSimulateCrashResume,
+  onRunTrack1Goal,
   onFilesUploaded,
 }: ChatCenterProps) {
   const [input, setInput] = useState("");
   const endRef = useRef<HTMLDivElement | null>(null);
+  const attachRef = useRef<HTMLInputElement | null>(null);
 
   useEffect(() => {
     endRef.current?.scrollIntoView({ behavior: "smooth" });
@@ -114,15 +182,15 @@ export function ChatCenter({
               <div className="min-w-0 flex-1">
                 <div className="mb-1 flex items-center gap-2">
                   <span className="text-xs font-semibold text-zinc-200">
-                    {msg.role === "assistant" ? "Auron Copilot" : "You"}
+                    {msg.role === "assistant" ? "Auron Orchestrator" : "You"}
                   </span>
                   <span className="text-[10px] text-zinc-500">
                     {msg.timestamp}
                   </span>
                 </div>
 
-                <div className="whitespace-pre-wrap text-sm leading-relaxed text-zinc-200">
-                  {msg.content}
+                <div className="space-y-1 text-sm leading-relaxed text-zinc-200">
+                  {renderFormattedContent(msg.content)}
                   {msg.isStreaming && (
                     <span className="ml-1 inline-block h-3.5 w-1.5 animate-pulse bg-emerald-400 align-middle" />
                   )}
@@ -150,6 +218,17 @@ export function ChatCenter({
       <div className="border-t border-zinc-800/80 bg-zinc-950 px-4 py-3.5 sm:px-8">
         <div className="mx-auto max-w-3xl">
           <div className="mb-2.5 flex flex-wrap gap-1.5">
+            <button
+              type="button"
+              disabled={isStreaming || isRunningGoal}
+              onClick={onRunTrack1Goal}
+              className="inline-flex items-center gap-1 rounded-full border border-emerald-500/40 bg-emerald-500/15 px-2.5 py-1 text-[11px] font-medium text-emerald-300 transition hover:border-emerald-400/60 hover:bg-emerald-500/25 disabled:opacity-50"
+            >
+              <Sparkles className="h-3 w-3 text-emerald-400" />
+              {isRunningGoal
+                ? "Running Track 1 Plan..."
+                : "Run Track 1: Site Safety & Crane Readiness Plan"}
+            </button>
             {QUICK_PROMPTS.map((q) => (
               <button
                 key={q}
@@ -168,11 +247,33 @@ export function ChatCenter({
             onSubmit={handleSubmit}
             className="flex items-center gap-2 rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 focus-within:border-emerald-500/50"
           >
+            <button
+              type="button"
+              disabled={isStreaming}
+              onClick={() => attachRef.current?.click()}
+              title="Upload Excel, PDF, Word, Photo, Audio, or Log"
+              className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-zinc-700/80 bg-zinc-800/70 text-zinc-300 transition hover:bg-zinc-700 hover:text-zinc-100 disabled:opacity-40"
+            >
+              <Paperclip className="h-4 w-4" />
+            </button>
+            <input
+              ref={attachRef}
+              type="file"
+              multiple
+              accept=".xlsx,.xls,.csv,.pdf,.docx,.doc,.png,.jpg,.jpeg,.webp,.wav,.mp3,.m4a,.ogg,.txt,.md,.json"
+              className="hidden"
+              onChange={(e) => {
+                if (e.target.files && e.target.files.length > 0) {
+                  onFilesUploaded(Array.from(e.target.files));
+                  e.target.value = "";
+                }
+              }}
+            />
             <input
               type="text"
               value={input}
               onChange={(e) => setInput(e.target.value)}
-              placeholder="Ask Auron about bid leveling, rank flips, citations, or crash recovery..."
+              placeholder="Ask Auron about bid leveling, rank flips, citations, or upload docs..."
               className="flex-1 bg-transparent text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none"
             />
             <button

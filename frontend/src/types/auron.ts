@@ -93,6 +93,12 @@ export interface Workspace {
   citations: ProvenanceCitation[];
   siteEvidence: SiteEvidenceItem[];
   telemetry: TelemetryLog[];
+  chatHistory?: {
+    id: string;
+    role: "user" | "assistant";
+    content: string;
+    timestamp: string;
+  }[];
 }
 
 export interface ChatMessage {

@@ -65,7 +65,7 @@ export function UploadDropzone({ onFilesSelected }: UploadDropzoneProps) {
           ref={inputRef}
           type="file"
           multiple
-          accept=".xlsx,.xls,.csv,.pdf,.png,.jpg,.jpeg,.wav,.mp3,.txt"
+          accept=".xlsx,.xls,.csv,.pdf,.docx,.doc,.png,.jpg,.jpeg,.webp,.wav,.mp3,.m4a,.ogg,.txt,.md,.json"
           className="hidden"
           onChange={(e) => handleFiles(e.target.files)}
         />

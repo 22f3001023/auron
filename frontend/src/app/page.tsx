@@ -1,17 +1,27 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useCallback, useEffect, useState } from "react";
 import { ChatCenter } from "@/components/ChatCenter";
 import { InspectorDrawer } from "@/components/InspectorDrawer";
 import { Sidebar } from "@/components/Sidebar";
 import { SAMPLE_WORKSPACES } from "@/data/mockData";
 import {
   fetchWorkspaceWithFallback,
-  streamCopilotResponse,
+  resumeWorkspacePlan,
+  runPlainEnglishGoal,
+  streamOrchestratorResponse,
+  uploadWorkspaceFiles,
 } from "@/lib/api";
 import { ChatMessage, PlanDagNode, SampleId, Workspace } from "@/types/auron";
 
 function buildInitialMessages(workspace: Workspace): ChatMessage[] {
+  const historyMsgs: ChatMessage[] = (workspace.chatHistory || []).map((m) => ({
+    id: m.id,
+    role: m.role,
+    content: m.content,
+    timestamp: m.timestamp,
+  }));
+
   return [
     {
       id: `init-${workspace.sampleId}`,
@@ -21,6 +31,7 @@ function buildInitialMessages(workspace: Workspace): ChatMessage[] {
       showDagCard: true,
       showUploadCard: true,
     },
+    ...historyMsgs,
   ];
 }
 
@@ -41,10 +52,11 @@ export default function CommandCenterPage() {
   );
   const [isStreaming, setIsStreaming] = useState(false);
   const [isSimulatingCrash, setIsSimulatingCrash] = useState(false);
+  const [isRunningGoal, setIsRunningGoal] = useState(false);
   const [isInspectorOpen, setIsInspectorOpen] = useState(true);
   const [isLiveBackend, setIsLiveBackend] = useState(false);
 
-  const handleSelectSample = async (sampleId: SampleId) => {
+  const handleSelectSample = useCallback(async (sampleId: SampleId) => {
     setActiveSampleId(sampleId);
     const { workspace: nextWs, isLiveBackend: live } =
       await fetchWorkspaceWithFallback(sampleId);
@@ -53,7 +65,11 @@ export default function CommandCenterPage() {
     setDagNodes(nextWs.dagNodes);
     setActiveRunId(nextWs.runs[nextWs.runs.length - 1]?.id || "");
     setMessages(buildInitialMessages(nextWs));
-  };
+  }, []);
+
+  useEffect(() => {
+    void handleSelectSample("dc_mep");
+  }, [handleSelectSample]);
 
   const handleSendMessage = async (prompt: string) => {
     const userMsg: ChatMessage = {
@@ -80,7 +96,7 @@ export default function CommandCenterPage() {
     setMessages((prev) => [...prev, userMsg, assistantMsg]);
     setIsStreaming(true);
 
-    await streamCopilotResponse(
+    await streamOrchestratorResponse(
       prompt,
       workspace,
       (token) => {
@@ -90,13 +106,20 @@ export default function CommandCenterPage() {
           )
         );
       },
-      () => {
+      async () => {
         setMessages((prev) =>
           prev.map((m) =>
             m.id === assistantId ? { ...m, isStreaming: false } : m
           )
         );
         setIsStreaming(false);
+        const { workspace: refreshed, isLiveBackend: live } =
+          await fetchWorkspaceWithFallback(activeSampleId);
+        if (live) {
+          setIsLiveBackend(true);
+          setWorkspace(refreshed);
+          setDagNodes(refreshed.dagNodes);
+        }
       }
     );
   };
@@ -105,47 +128,116 @@ export default function CommandCenterPage() {
     if (isSimulatingCrash) return;
     setIsSimulatingCrash(true);
 
-    // 1. Simulate crash on node 2/3
+    // 1. Simulate crash on node
+    const crashIdx = Math.min(2, Math.max(0, dagNodes.length - 1));
     setDagNodes((prev) =>
       prev.map((n, idx) =>
-        idx === 2
+        idx === crashIdx
           ? { ...n, state: "crashed", detail: "Simulated worker crash at ckpt!" }
           : n
       )
     );
-    await new Promise((r) => setTimeout(r, 900));
+    await new Promise((r) => setTimeout(r, 700));
 
-    // 2. Resume from checkpoint
+    // 2. Resume from checkpoint (real backend when live)
     setDagNodes((prev) =>
       prev.map((n, idx) =>
-        idx === 2
+        idx === crashIdx
           ? {
               ...n,
               state: "running",
-              detail: "Resuming from PostgreSQL checkpoint...",
+              detail: "Resuming from checkpoint...",
             }
           : n
       )
     );
-    await new Promise((r) => setTimeout(r, 900));
+    const resumed = isLiveBackend
+      ? await resumeWorkspacePlan(activeSampleId)
+      : null;
 
-    // 3. Mark resumed
-    setDagNodes((prev) =>
-      prev.map((n, idx) =>
-        idx === 2
-          ? {
-              ...n,
-              state: "resumed",
-              detail: "Recovered idempotently from checkpoint (0 duplicate work).",
-            }
-          : n
-      )
-    );
+    if (resumed) {
+      setWorkspace(resumed);
+      setDagNodes(
+        resumed.dagNodes.map((n, idx) =>
+          idx === crashIdx
+            ? {
+                ...n,
+                state: "resumed",
+                detail: "Recovered idempotently from backend checkpoint.",
+              }
+            : n
+        )
+      );
+    } else {
+      await new Promise((r) => setTimeout(r, 700));
+      setDagNodes((prev) =>
+        prev.map((n, idx) =>
+          idx === crashIdx
+            ? {
+                ...n,
+                state: "resumed",
+                detail: "Recovered idempotently from checkpoint (0 duplicate work).",
+              }
+            : n
+        )
+      );
+    }
     setIsSimulatingCrash(false);
   };
 
-  const handleFilesUploaded = (files: File[]) => {
+  const handleRunTrack1Goal = async () => {
+    if (isRunningGoal || isStreaming) return;
+    const goal = "Site Safety & Crane Readiness Plan";
+    setIsRunningGoal(true);
+
+    const updated = await runPlainEnglishGoal(activeSampleId, goal);
+    if (updated) {
+      setIsLiveBackend(true);
+      setWorkspace(updated);
+      setDagNodes(updated.dagNodes);
+      setMessages((prev) => [
+        ...prev,
+        {
+          id: `goal-${Date.now()}`,
+          role: "assistant",
+          timestamp: "Just now",
+          content: `Executed **Track 1 Plain-English Goal**: \`${goal}\`.\n\nUpdated **${updated.dagNodes.length}** Plan DAG nodes and refreshed the **Leveled Bid Matrix** & **Inspector** live.`,
+          showDagCard: true,
+        },
+      ]);
+    } else {
+      setMessages((prev) => [
+        ...prev,
+        {
+          id: `goal-${Date.now()}`,
+          role: "assistant",
+          timestamp: "Just now",
+          content: `Could not reach live backend for **Track 1**: \`${goal}\`. Ensure the Auron API server is running.`,
+        },
+      ]);
+    }
+    setIsRunningGoal(false);
+  };
+
+  const handleFilesUploaded = async (files: File[]) => {
     const names = files.map((f) => f.name).join(", ");
+    if (isLiveBackend) {
+      const updated = await uploadWorkspaceFiles(activeSampleId, files);
+      if (updated) {
+        setWorkspace(updated);
+        setDagNodes(updated.dagNodes);
+        setMessages((prev) => [
+          ...prev,
+          {
+            id: `up-${Date.now()}`,
+            role: "assistant",
+            timestamp: "Just now",
+            content: `Uploaded and processed **${files.length}** file(s) in Auron backend: \`${names}\`. Bid matrix and citations updated.`,
+          },
+        ]);
+        return;
+      }
+    }
     setMessages((prev) => [
       ...prev,
       {
@@ -164,8 +256,10 @@ export default function CommandCenterPage() {
         activeSampleId={activeSampleId}
         activeRunId={activeRunId}
         isLiveBackend={isLiveBackend}
+        chatMessages={messages}
         onSelectSample={handleSelectSample}
         onSelectRun={setActiveRunId}
+        onNewChat={() => setMessages(buildInitialMessages({ ...workspace, chatHistory: [] }))}
       />
       <ChatCenter
         workspace={workspace}
@@ -173,10 +267,12 @@ export default function CommandCenterPage() {
         dagNodes={dagNodes}
         isStreaming={isStreaming}
         isSimulatingCrash={isSimulatingCrash}
+        isRunningGoal={isRunningGoal}
         isInspectorOpen={isInspectorOpen}
         onToggleInspector={() => setIsInspectorOpen((v) => !v)}
         onSendMessage={handleSendMessage}
         onSimulateCrashResume={handleSimulateCrashResume}
+        onRunTrack1Goal={handleRunTrack1Goal}
         onFilesUploaded={handleFilesUploaded}
       />
       <InspectorDrawer workspace={workspace} isOpen={isInspectorOpen} />

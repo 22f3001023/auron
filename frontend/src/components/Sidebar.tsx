@@ -9,18 +9,22 @@ import {
   Database,
   FolderKanban,
   HardHat,
+  History,
   Layers,
+  MessageSquarePlus,
   Zap,
 } from "lucide-react";
-import { MultiDayRun, SampleId, Workspace } from "@/types/auron";
+import { ChatMessage, MultiDayRun, SampleId, Workspace } from "@/types/auron";
 
 interface SidebarProps {
   workspaces: Workspace[];
   activeSampleId: SampleId;
   activeRunId: string;
   isLiveBackend: boolean;
+  chatMessages: ChatMessage[];
   onSelectSample: (sampleId: SampleId) => void;
   onSelectRun: (runId: string) => void;
+  onNewChat: () => void;
 }
 
 const SAMPLE_META: Record<
@@ -49,11 +53,14 @@ export function Sidebar({
   activeSampleId,
   activeRunId,
   isLiveBackend,
+  chatMessages,
   onSelectSample,
   onSelectRun,
+  onNewChat,
 }: SidebarProps) {
   const activeWorkspace =
     workspaces.find((w) => w.sampleId === activeSampleId) || workspaces[0];
+  const userQueries = chatMessages.filter((m) => m.role === "user");
 
   return (
     <aside className="flex h-full w-72 shrink-0 flex-col border-r border-zinc-800/80 bg-zinc-950 text-zinc-200">
@@ -89,6 +96,14 @@ export function Sidebar({
       </div>
 
       <div className="flex-1 space-y-6 overflow-y-auto px-3 py-4">
+        <button
+          onClick={onNewChat}
+          className="flex w-full items-center justify-center gap-2 rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-3 py-2 text-xs font-medium text-emerald-300 transition hover:bg-emerald-500/20"
+        >
+          <MessageSquarePlus className="h-3.5 w-3.5" />
+          New Chat
+        </button>
+
         {/* Workspaces List */}
         <div>
           <div className="mb-2 flex items-center gap-1.5 px-2 text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
@@ -161,6 +176,35 @@ export function Sidebar({
               );
             })}
           </div>
+        </div>
+
+        {/* Chat History */}
+        <div>
+          <div className="mb-2 flex items-center gap-1.5 px-2 text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
+            <History className="h-3.5 w-3.5" />
+            Chat History ({userQueries.length})
+          </div>
+          {userQueries.length === 0 ? (
+            <div className="px-2 text-[11px] text-zinc-500">
+              No prompts yet for this workspace.
+            </div>
+          ) : (
+            <div className="space-y-1">
+              {userQueries.slice(-6).reverse().map((q) => (
+                <div
+                  key={q.id}
+                  className="rounded-lg border border-zinc-800/70 bg-zinc-900/50 px-2.5 py-1.5"
+                >
+                  <div className="truncate text-[11px] text-zinc-200">
+                    {q.content}
+                  </div>
+                  <div className="mt-0.5 text-[10px] text-zinc-500">
+                    {q.timestamp}
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
         </div>
 
         {/* 1-Click Sample Loaders */}

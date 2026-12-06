@@ -3,6 +3,8 @@ from __future__ import annotations
 import asyncio
 from collections import defaultdict
 from datetime import datetime, timezone
+from decimal import Decimal, ROUND_HALF_UP
+import os
 from typing import Any, Awaitable, Callable, Optional
 
 from app.schemas import (
@@ -92,8 +94,12 @@ class DagExecutor:
                 node.output_payload = {"vendor_name": quote.vendor_name, "items": len(quote.line_items)}
 
             elif node.worker_type == "leveler":
-                leveled = self._level_and_detect_traps(workspace.site_constraints, workspace.vendor_quotes)
-                node.output_payload = {"leveled_rows": [r.model_dump(mode="json") for r in leveled]}
+                leveled = await self._level_with_rust_core(workspace.site_constraints, workspace.vendor_quotes)
+                diffs = await self._diff_versions_with_rust_core(workspace.vendor_quotes)
+                node.output_payload = {
+                    "leveled_rows": [r.model_dump(mode="json") for r in leveled],
+                    "version_diffs": diffs,
+                }
 
             elif node.worker_type == "clarifier":
                 leveled_dicts = workspace.dag_nodes["leveler"].output_payload.get("leveled_rows", [])
@@ -121,6 +127,104 @@ class DagExecutor:
             if on_progress:
                 await on_progress({"event": "node_failed", "node_id": node.node_id, "error": str(exc)})
             raise
+
+    async def _level_with_rust_core(
+        self,
+        constraints: list[SiteConstraint],
+        quotes: list[VendorQuote],
+    ) -> list[LeveledRow]:
+        urls = [os.getenv("RUST_CORE_URL", "http://host.containers.internal:8080"), "http://localhost:8080"]
+        payload = {
+            "constraints": [c.model_dump(mode="json") for c in constraints],
+            "quotes": [q.model_dump(mode="json") for q in quotes],
+        }
+        try:
+            import httpx
+
+            async with httpx.AsyncClient(timeout=2.0) as client:
+                for base_url in dict.fromkeys(urls):
+                    try:
+                        resp = await client.post(f"{base_url.rstrip('/')}/level", json=payload)
+                        if resp.status_code == 200:
+                            data = resp.json()
+                            rows = data.get("leveled_rows") if isinstance(data, dict) else data
+                            if isinstance(rows, list):
+                                return [LeveledRow.model_validate(r) for r in rows]
+                    except Exception:
+                        continue
+        except Exception:
+            pass
+        return self._level_and_detect_traps(constraints, quotes)
+
+    async def _diff_versions_with_rust_core(self, quotes: list[VendorQuote]) -> list[dict[str, Any]]:
+        v1_quotes = [q for q in quotes if "v1" in q.source_file.lower()]
+        v2_quotes = [q for q in quotes if "v2" in q.source_file.lower()]
+        if not v1_quotes or not v2_quotes:
+            return []
+
+        urls = [os.getenv("RUST_CORE_URL", "http://host.containers.internal:8080"), "http://localhost:8080"]
+        payload = {
+            "v1": [q.model_dump(mode="json") for q in v1_quotes],
+            "v2": [q.model_dump(mode="json") for q in v2_quotes],
+        }
+        try:
+            import httpx
+
+            async with httpx.AsyncClient(timeout=2.0) as client:
+                for base_url in dict.fromkeys(urls):
+                    try:
+                        resp = await client.post(f"{base_url.rstrip('/')}/diff", json=payload)
+                        if resp.status_code == 200:
+                            data = resp.json()
+                            if isinstance(data, list):
+                                return data
+                            if isinstance(data, dict) and isinstance(data.get("diffs"), list):
+                                return data["diffs"]
+                    except Exception:
+                        continue
+        except Exception:
+            pass
+
+        # Python Decimal fallback for v1 -> v2 diffing
+        diffs: list[dict[str, Any]] = []
+        v1_map: dict[str, Decimal] = {}
+        for q in v1_quotes:
+            for item in q.line_items:
+                v1_map[item.description.strip().lower()] = Decimal(str(item.total_price))
+
+        for q in v2_quotes:
+            for item in q.line_items:
+                key = item.description.strip().lower()
+                old_val = v1_map.get(key)
+                new_val = Decimal(str(item.total_price))
+                if old_val is not None and old_val != new_val:
+                    delta = (new_val - old_val).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+                    pct = ((delta / old_val) * Decimal("100")).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP) if old_val else Decimal("0.00")
+                    diffs.append(
+                        {
+                            "description": item.description,
+                            "v1_total": float(old_val),
+                            "v2_total": float(new_val),
+                            "delta": float(delta),
+                            "delta_pct": float(pct),
+                            "source_file": q.source_file,
+                        }
+                    )
+        return diffs
+
+    @staticmethod
+    def _to_decimal(val: float | int | str) -> Decimal:
+        return Decimal(str(val))
+
+    @staticmethod
+    def _landed_multiplier(quote: VendorQuote) -> Decimal:
+        notes_text = " ".join(quote.notes + quote.exclusions).lower()
+        if "ex-works" in notes_text or "ex works" in notes_text:
+            # Ex-Works: + 18% GST + 4.5% freight
+            return Decimal("1.225")
+        if "gst" in notes_text:
+            return Decimal("1.18")
+        return Decimal("1.0")
 
     def _level_and_detect_traps(
         self,
@@ -160,18 +264,38 @@ class DagExecutor:
                 traps.append(TrapType.SCOPE_GAP)
                 details.append(f"Missing from vendors: {missing_vendors}")
 
+            raw_prices: dict[str, Optional[float]] = {v: None for v in all_vendors}
+            has_kg = "kg" in units
+            has_mt = "mt" in units
+            target_unit = "MT" if (has_kg and has_mt) else entries[0][1].unit
+
             for q, item in entries:
-                vendor_prices[q.vendor_name] = item.total_price
-                vendor_unit_prices[q.vendor_name] = item.unit_price
+                qty_d = self._to_decimal(item.quantity)
+                unit_p_d = self._to_decimal(item.unit_price)
+                total_d = self._to_decimal(item.total_price)
+
+                # Unit conversion: kg <-> MT
+                if has_kg and has_mt and item.unit.lower() == "kg":
+                    qty_d = qty_d / Decimal("1000")
+                    unit_p_d = unit_p_d * Decimal("1000")
+
+                mult = self._landed_multiplier(q)
+                landed_d = (total_d * mult).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+
+                raw_prices[q.vendor_name] = float(total_d.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
+                vendor_prices[q.vendor_name] = float(landed_d)
+                vendor_unit_prices[q.vendor_name] = float(unit_p_d.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
                 if item.citation:
                     citations.append(item.citation)
 
                 # Math discrepancy check
-                expected = round(item.quantity * item.unit_price, 2)
-                if abs(expected - round(item.total_price, 2)) > 0.01:
+                expected_d = (self._to_decimal(item.quantity) * self._to_decimal(item.unit_price)).quantize(
+                    Decimal("0.01"), rounding=ROUND_HALF_UP
+                )
+                if abs(expected_d - total_d.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)) > Decimal("0.01"):
                     if TrapType.MATH_DISCREPANCY not in traps:
                         traps.append(TrapType.MATH_DISCREPANCY)
-                    details.append(f"{q.vendor_name}: {item.quantity}*{item.unit_price}={expected} != {item.total_price}")
+                    details.append(f"{q.vendor_name}: {item.quantity}*{item.unit_price}={expected_d} != {item.total_price}")
 
                 # Lead time violation
                 if max_lead_days is not None and item.lead_time_days is not None and item.lead_time_days > max_lead_days:
@@ -192,13 +316,19 @@ class DagExecutor:
                         traps.append(TrapType.SITE_ACCESS_CONFLICT)
                     details.append(f"{q.vendor_name} '{item.description}' may conflict with site access constraint")
 
+            # Check raw-vs-landed rank flip
+            raw_ranked = [v for v, _ in sorted(((v, p) for v, p in raw_prices.items() if p is not None), key=lambda x: x[1])]
+            landed_ranked = [v for v, _ in sorted(((v, p) for v, p in vendor_prices.items() if p is not None), key=lambda x: x[1])]
+            if len(raw_ranked) > 1 and raw_ranked != landed_ranked:
+                details.append(f"Raw-vs-landed rank flip: raw={raw_ranked} -> landed={landed_ranked}")
+
             valid_prices = {v: p for v, p in vendor_prices.items() if p is not None}
             recommended = min(valid_prices, key=valid_prices.get) if valid_prices else None
 
             rows.append(
                 LeveledRow(
                     scope_item=entries[0][1].description,
-                    normalized_unit=entries[0][1].unit,
+                    normalized_unit=target_unit,
                     vendor_prices=vendor_prices,
                     vendor_normalized_unit_prices=vendor_unit_prices,
                     traps_detected=traps,
