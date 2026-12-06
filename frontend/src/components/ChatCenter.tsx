@@ -116,8 +116,8 @@ export function ChatCenter({
   const attachRef = useRef<HTMLInputElement | null>(null);
 
   useEffect(() => {
-    endRef.current?.scrollIntoView({ behavior: "smooth" });
-  }, [messages]);
+    endRef.current?.scrollIntoView({ behavior: "auto" });
+  }, [messages.length, isStreaming]);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();

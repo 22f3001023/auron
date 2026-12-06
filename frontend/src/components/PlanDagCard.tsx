@@ -63,7 +63,7 @@ export function PlanDagCard({
           return (
             <div
               key={node.id}
-              className={`rounded-lg border p-2.5 transition ${
+              className={`min-w-0 overflow-hidden rounded-lg border p-2.5 transition ${
                 isCrashed
                   ? "border-rose-500/50 bg-rose-500/10"
                   : isRunning
@@ -95,10 +95,13 @@ export function PlanDagCard({
                   )}
                 </div>
               </div>
-              <div className="mt-1.5 text-xs font-medium text-zinc-100">
-                {node.label}
+              <div
+                className="mt-1.5 truncate text-xs font-medium text-zinc-100"
+                title={node.label}
+              >
+                {node.label.replace(/\/app\/samples\/[^/]+\//g, "")}
               </div>
-              <div className="mt-0.5 text-[11px] text-zinc-400">
+              <div className="mt-0.5 line-clamp-2 break-words text-[11px] text-zinc-400">
                 {node.detail}
               </div>
             </div>
