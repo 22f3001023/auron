@@ -14,3 +14,5 @@ build/
 .DS_Store
 .amber_checkpoints/
 .amber_uploads/
+plans/
+docs/hackathon/

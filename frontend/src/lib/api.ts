@@ -1,5 +1,13 @@
 import { SAMPLE_WORKSPACES } from "@/data/mockData";
-import { SampleId, Workspace } from "@/types/auron";
+import {
+  AgentCapabilityMeta,
+  ChatThread,
+  KnowledgeBase,
+  SampleId,
+  TokenUsage,
+  VerticalAgent,
+  Workspace,
+} from "@/types/auron";
 
 const API_BASE =
   process.env.NEXT_PUBLIC_API_URL?.replace(/\/$/, "") || "http://localhost:8000";
@@ -25,7 +33,7 @@ export async function fetchWorkspaceWithFallback(
 }
 
 export async function uploadWorkspaceFiles(
-  sampleId: SampleId,
+  sampleId: string,
   files: File[]
 ): Promise<Workspace | null> {
   try {
@@ -46,12 +54,12 @@ export async function uploadWorkspaceFiles(
   return null;
 }
 
-export function getReportPdfUrl(sampleId: SampleId): string {
+export function getReportPdfUrl(sampleId: string): string {
   return `${API_BASE}/workspaces/${sampleId}/report.pdf`;
 }
 
 export async function runPlainEnglishGoal(
-  sampleId: SampleId,
+  sampleId: string,
   goal: string
 ): Promise<Workspace | null> {
   try {
@@ -70,7 +78,7 @@ export async function runPlainEnglishGoal(
 }
 
 export async function resumeWorkspacePlan(
-  sampleId: SampleId
+  sampleId: string
 ): Promise<Workspace | null> {
   try {
     const res = await fetch(`${API_BASE}/workspaces/${sampleId}/resume`, {
@@ -89,7 +97,12 @@ export async function streamOrchestratorResponse(
   prompt: string,
   workspace: Workspace,
   onToken: (token: string) => void,
-  onDone: () => void
+  onDone: () => void,
+  options?: {
+    agentId?: string | null;
+    threadId?: string | null;
+    onUsage?: (usage: TokenUsage) => void;
+  }
 ): Promise<void> {
   try {
     const controller = new AbortController();
@@ -101,6 +114,8 @@ export async function streamOrchestratorResponse(
         workspace_id: workspace.id,
         sample_id: workspace.sampleId,
         prompt,
+        agent_id: options?.agentId ?? undefined,
+        thread_id: options?.threadId ?? undefined,
       }),
       signal: controller.signal,
     });
@@ -109,16 +124,34 @@ export async function streamOrchestratorResponse(
     if (res.ok && res.body) {
       const reader = res.body.getReader();
       const decoder = new TextDecoder();
+      let currentEvent = "message";
       while (true) {
         const { done, value } = await reader.read();
         if (done) break;
         const chunk = decoder.decode(value, { stream: true });
         for (const line of chunk.split("\n")) {
+          if (line.startsWith("event: ")) {
+            currentEvent = line.slice(7).trim();
+            continue;
+          }
+          if (line === "") {
+            currentEvent = "message";
+            continue;
+          }
           if (line.startsWith("data: ")) {
             const payload = line.slice(6);
             if (payload === "[DONE]") {
               onDone();
               return;
+            }
+            if (currentEvent === "usage") {
+              try {
+                const usageData = JSON.parse(payload) as TokenUsage;
+                options?.onUsage?.(usageData);
+              } catch {
+                // Ignore malformed usage frame
+              }
+              continue;
             }
             try {
               const parsed = JSON.parse(payload);
@@ -158,5 +191,263 @@ export async function streamOrchestratorResponse(
     await new Promise((r) => setTimeout(r, 18));
     onToken(token);
   }
+  const promptTokens = Math.max(1, Math.floor(prompt.length / 4));
+  const completionTokens = Math.max(1, Math.floor(reply.length / 4));
+  const totalTokens = promptTokens + completionTokens;
+  options?.onUsage?.({
+    prompt_tokens: promptTokens,
+    completion_tokens: completionTokens,
+    total_tokens: totalTokens,
+    prompt_k: Number((promptTokens / 1000).toFixed(2)),
+    completion_k: Number((completionTokens / 1000).toFixed(2)),
+    total_k: Number((totalTokens / 1000).toFixed(2)),
+    estimated: true,
+    model: "offline-fallback",
+  });
   onDone();
+}
+
+// ---------------------------------------------------------------------------
+// Projects API (Track 1 & 3)
+// ---------------------------------------------------------------------------
+
+export async function listProjects(): Promise<Workspace[]> {
+  try {
+    const res = await fetch(`${API_BASE}/projects`);
+    if (res.ok) return await res.json();
+  } catch {
+    // Fallback to empty
+  }
+  return [];
+}
+
+export async function createProject(payload: {
+  name: string;
+  subtitle?: string;
+  instructions?: string;
+  knowledge_base_ids?: string[];
+  default_agent_id?: string | null;
+}): Promise<Workspace | null> {
+  try {
+    const res = await fetch(`${API_BASE}/projects`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+    if (res.ok) return await res.json();
+  } catch {
+    // Ignore
+  }
+  return null;
+}
+
+export async function updateProject(
+  workspaceId: string,
+  payload: {
+    name?: string;
+    subtitle?: string;
+    instructions?: string;
+    knowledge_base_ids?: string[];
+    default_agent_id?: string | null;
+  }
+): Promise<Workspace | null> {
+  try {
+    const res = await fetch(`${API_BASE}/projects/${workspaceId}`, {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+    if (res.ok) return await res.json();
+  } catch {
+    // Ignore
+  }
+  return null;
+}
+
+export async function deleteProject(workspaceId: string): Promise<boolean> {
+  try {
+    const res = await fetch(`${API_BASE}/projects/${workspaceId}`, {
+      method: "DELETE",
+    });
+    return res.ok;
+  } catch {
+    return false;
+  }
+}
+
+export async function createProjectThread(
+  workspaceId: string,
+  title = "New Thread"
+): Promise<ChatThread | null> {
+  try {
+    const res = await fetch(`${API_BASE}/projects/${workspaceId}/threads`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ title }),
+    });
+    if (res.ok) return await res.json();
+  } catch {
+    // Ignore
+  }
+  return null;
+}
+
+// ---------------------------------------------------------------------------
+// Knowledge Bases API
+// ---------------------------------------------------------------------------
+
+export async function listKnowledgeBases(): Promise<KnowledgeBase[]> {
+  try {
+    const res = await fetch(`${API_BASE}/knowledge-bases`);
+    if (res.ok) return await res.json();
+  } catch {
+    // Ignore
+  }
+  return [];
+}
+
+export async function createKnowledgeBase(payload: {
+  name: string;
+  description?: string;
+}): Promise<KnowledgeBase | null> {
+  try {
+    const res = await fetch(`${API_BASE}/knowledge-bases`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+    if (res.ok) return await res.json();
+  } catch {
+    // Ignore
+  }
+  return null;
+}
+
+export async function deleteKnowledgeBase(kbId: string): Promise<boolean> {
+  try {
+    const res = await fetch(`${API_BASE}/knowledge-bases/${kbId}`, {
+      method: "DELETE",
+    });
+    return res.ok;
+  } catch {
+    return false;
+  }
+}
+
+export async function uploadKnowledgeDocument(
+  kbId: string,
+  file: File
+): Promise<KnowledgeBase | null> {
+  try {
+    const formData = new FormData();
+    formData.append("file", file);
+    const res = await fetch(`${API_BASE}/knowledge-bases/${kbId}/documents`, {
+      method: "POST",
+      body: formData,
+    });
+    if (res.ok) return await res.json();
+  } catch {
+    // Ignore
+  }
+  return null;
+}
+
+export async function deleteKnowledgeDocument(
+  kbId: string,
+  docId: string
+): Promise<KnowledgeBase | null> {
+  try {
+    const res = await fetch(
+      `${API_BASE}/knowledge-bases/${kbId}/documents/${docId}`,
+      { method: "DELETE" }
+    );
+    if (res.ok) return await res.json();
+  } catch {
+    // Ignore
+  }
+  return null;
+}
+
+// ---------------------------------------------------------------------------
+// Vertical Agents & Capabilities API
+// ---------------------------------------------------------------------------
+
+export async function listCapabilities(): Promise<AgentCapabilityMeta[]> {
+  try {
+    const res = await fetch(`${API_BASE}/capabilities`);
+    if (res.ok) return await res.json();
+  } catch {
+    // Ignore
+  }
+  return [];
+}
+
+export async function listAgents(): Promise<VerticalAgent[]> {
+  try {
+    const res = await fetch(`${API_BASE}/agents`);
+    if (res.ok) return await res.json();
+  } catch {
+    // Ignore
+  }
+  return [];
+}
+
+export async function createAgent(payload: {
+  name: string;
+  slug?: string;
+  vertical?: string;
+  description?: string;
+  system_prompt?: string;
+  model?: string | null;
+  capabilities?: string[];
+  knowledge_base_ids?: string[];
+}): Promise<VerticalAgent | null> {
+  try {
+    const res = await fetch(`${API_BASE}/agents`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+    if (res.ok) return await res.json();
+  } catch {
+    // Ignore
+  }
+  return null;
+}
+
+export async function updateAgent(
+  agentId: string,
+  payload: Partial<{
+    name: string;
+    slug: string;
+    vertical: string;
+    description: string;
+    system_prompt: string;
+    model: string | null;
+    capabilities: string[];
+    knowledge_base_ids: string[];
+  }>
+): Promise<VerticalAgent | null> {
+  try {
+    const res = await fetch(`${API_BASE}/agents/${agentId}`, {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+    if (res.ok) return await res.json();
+  } catch {
+    // Ignore
+  }
+  return null;
+}
+
+export async function deleteAgent(agentId: string): Promise<boolean> {
+  try {
+    const res = await fetch(`${API_BASE}/agents/${agentId}`, {
+      method: "DELETE",
+    });
+    return res.ok;
+  } catch {
+    return false;
+  }
 }

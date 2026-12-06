@@ -24,7 +24,7 @@ export function UploadDropzone({ onFilesSelected }: UploadDropzoneProps) {
   };
 
   return (
-    <div className="my-3 rounded-xl border border-zinc-800 bg-zinc-900/70 p-3.5">
+    <div className="my-3 rounded-xl border border-white/[0.08] bg-[#11141a] p-3.5">
       <div
         onDragOver={(e) => {
           e.preventDefault();
@@ -40,7 +40,7 @@ export function UploadDropzone({ onFilesSelected }: UploadDropzoneProps) {
         className={`flex cursor-pointer flex-col items-center justify-center rounded-lg border border-dashed px-4 py-5 text-center transition ${
           isDragging
             ? "border-emerald-400 bg-emerald-500/10"
-            : "border-zinc-700 bg-zinc-950/60 hover:border-zinc-500"
+            : "border-white/[0.12] bg-[#090a0d] hover:border-emerald-500/40"
         }`}
       >
         <UploadCloud className="mb-2 h-6 w-6 text-emerald-400" />

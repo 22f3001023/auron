@@ -1,14 +1,19 @@
 from __future__ import annotations
 
 import asyncio
+import json
 import os
 import re
 import time
 from datetime import datetime, timezone
 from typing import Any, AsyncIterator, Optional
 
+from app.agents.capabilities import execute_mapped_capabilities
+from app.agents.registry import AgentRegistry
+from app.knowledge.retriever import retrieve_chunks
+from app.knowledge.store import KnowledgeBaseStore
 from app.portkey_client import build_portkey_client
-from app.schemas import ChatMessage, Citation, Workspace
+from app.schemas import ChatMessage, Citation, TokenUsage, VerticalAgent, Workspace
 
 
 class OrchestratorChat:
@@ -140,12 +145,88 @@ class OrchestratorChat:
             f"- **Grounded In:** {cit_refs or 'workspace memory'}"
         )
 
-    async def stream_response(
-        self, workspace: Workspace, user_message: str
-    ) -> AsyncIterator[dict[str, str]]:
-        workspace.chat_history.append(
-            ChatMessage(workspace_id=workspace.workspace_id, role="user", content=user_message)
+    def _build_token_usage(
+        self,
+        prompt_text: str,
+        completion_text: str,
+        model_name: str,
+        raw_usage: Optional[Any] = None,
+    ) -> TokenUsage:
+        if raw_usage is not None:
+            p = int(getattr(raw_usage, "prompt_tokens", 0) or 0)
+            c = int(getattr(raw_usage, "completion_tokens", 0) or 0)
+            t = int(getattr(raw_usage, "total_tokens", p + c) or (p + c))
+            if t > 0:
+                return TokenUsage(
+                    prompt_tokens=p,
+                    completion_tokens=c,
+                    total_tokens=t,
+                    prompt_k=round(p / 1000, 2),
+                    completion_k=round(c / 1000, 2),
+                    total_k=round(t / 1000, 2),
+                    estimated=False,
+                    model=model_name,
+                )
+
+        p = max(1, len(prompt_text) // 4)
+        c = max(1, len(completion_text) // 4)
+        t = p + c
+        return TokenUsage(
+            prompt_tokens=p,
+            completion_tokens=c,
+            total_tokens=t,
+            prompt_k=round(p / 1000, 2),
+            completion_k=round(c / 1000, 2),
+            total_k=round(t / 1000, 2),
+            estimated=True,
+            model=model_name,
         )
+
+    async def _resolve_agent(
+        self,
+        workspace: Workspace,
+        user_message: str,
+        agent_id: Optional[str],
+        agent_registry: Optional[AgentRegistry],
+    ) -> Optional[VerticalAgent]:
+        if agent_registry is None:
+            return None
+        mention = re.search(r"@([a-zA-Z0-9_-]+)", user_message)
+        if mention:
+            by_slug = await agent_registry.get_by_slug(mention.group(1))
+            if by_slug is not None:
+                return by_slug
+        target_id = agent_id or workspace.default_agent_id
+        if target_id:
+            return await agent_registry.get_by_id(target_id)
+        return None
+
+    async def stream_response(
+        self,
+        workspace: Workspace,
+        user_message: str,
+        agent_id: Optional[str] = None,
+        thread_id: Optional[str] = None,
+        kb_store: Optional[KnowledgeBaseStore] = None,
+        agent_registry: Optional[AgentRegistry] = None,
+    ) -> AsyncIterator[dict[str, str]]:
+        active_thread_id = thread_id or workspace.active_thread_id
+        agent = await self._resolve_agent(workspace, user_message, agent_id, agent_registry)
+
+        user_msg = ChatMessage(
+            workspace_id=workspace.workspace_id,
+            role="user",
+            content=user_message,
+            agent_id=agent.agent_id if agent else None,
+            agent_name=agent.name if agent else None,
+            thread_id=active_thread_id,
+        )
+        workspace.chat_history.append(user_msg)
+        if active_thread_id:
+            for thr in workspace.threads:
+                if thr.thread_id == active_thread_id:
+                    thr.messages.append(user_msg)
+                    break
 
         citations: list[Citation] = []
         for c in workspace.site_constraints:
@@ -153,31 +234,65 @@ class OrchestratorChat:
         for q in workspace.vendor_quotes:
             citations.extend(q.citations)
 
+        cap_context = ""
+        if agent is not None:
+            cap_context, cap_citations = await execute_mapped_capabilities(
+                agent, workspace, user_message, kb_store=kb_store
+            )
+            citations.extend(cap_citations)
+
+        kb_context = ""
+        if kb_store is not None and workspace.knowledge_base_ids and not cap_context:
+            chunks = await retrieve_chunks(user_message, workspace.knowledge_base_ids, kb_store, top_k=5)
+            if chunks:
+                kb_lines = ["[Project Knowledge Base Context]"]
+                for ch in chunks:
+                    kb_lines.append(f"- ({ch.source_file}#{ch.chunk_index}): {ch.content}")
+                    citations.append(
+                        Citation(
+                            source_file=ch.source_file,
+                            source_type="kb",
+                            snippet=ch.content[:220],
+                            confidence=0.9,
+                        )
+                    )
+                kb_context = "\n".join(kb_lines)
+
         reply = ""
-        model_name = os.getenv(
-            "PORTKEY_MODEL", "@vertexai-aifoundry-global-001/gemini-4-hydrogen"
+        raw_usage: Optional[Any] = None
+        model_name = (
+            (agent.model if agent and agent.model else None)
+            or os.getenv("PORTKEY_MODEL", "@vertexai-aifoundry-global-001/gemini-4-hydrogen")
         )
         t0 = time.perf_counter()
 
+        context = self._build_grounding_context(workspace)
+        system_parts = [
+            "You are Auron Orchestrator, a construction procurement & site-intelligence AI agent. "
+            "Answer strictly using the grounded workspace context below. "
+            "Never fabricate vendors, PO numbers, or prices: if evidence is missing, explicitly state that it is missing. "
+            "If gate_decision is HUMAN_REVIEW or ESCALATE, do not recommend unconditional award. "
+            "Use clean Markdown bullet points, cite source files and specific numbers when available, and be concise.",
+        ]
+        if workspace.instructions.strip():
+            system_parts.append(f"Project Instructions:\n{workspace.instructions.strip()}")
+        if agent is not None and agent.system_prompt.strip():
+            system_parts.append(f"Agent Persona (@{agent.slug} — {agent.name}):\n{agent.system_prompt.strip()}")
+        if cap_context:
+            system_parts.append(cap_context)
+        if kb_context:
+            system_parts.append(kb_context)
+        system_parts.append(context)
+        system_prompt = "\n\n".join(system_parts)
+
         if self.client is not None:
-            context = self._build_grounding_context(workspace)
             history_msgs = [
                 {"role": m.role, "content": m.content}
                 for m in workspace.chat_history[-8:-1]
                 if m.role in ("user", "assistant")
             ]
             messages = [
-                {
-                    "role": "system",
-                    "content": (
-                        "You are Auron Orchestrator, a construction procurement & site-intelligence AI agent. "
-                        "Answer strictly using the grounded workspace context below. "
-                        "Never fabricate vendors, PO numbers, or prices: if evidence is missing, explicitly state that it is missing. "
-                        "If gate_decision is HUMAN_REVIEW or ESCALATE, do not recommend unconditional award. "
-                        "Use clean Markdown bullet points, cite source files and specific numbers when available, and be concise.\n\n"
-                        f"{context}"
-                    ),
-                },
+                {"role": "system", "content": system_prompt},
                 *history_msgs,
                 {"role": "user", "content": user_message},
             ]
@@ -188,6 +303,7 @@ class OrchestratorChat:
                     messages=messages,
                 )
                 reply = (resp.choices[0].message.content or "").strip()
+                raw_usage = getattr(resp, "usage", None)
                 latency_ms = int((time.perf_counter() - t0) * 1000)
                 workspace.telemetry_logs.insert(
                     0,
@@ -218,22 +334,44 @@ class OrchestratorChat:
                 reply = ""
 
         if not reply:
-            reply = self._build_grounded_fallback(workspace, user_message, citations)
+            fallback_parts: list[str] = []
+            if agent is not None:
+                fallback_parts.append(f"**@{agent.slug} ({agent.name})**")
+            if cap_context:
+                fallback_parts.append(cap_context)
+            elif kb_context:
+                fallback_parts.append(kb_context)
+            fallback_parts.append(self._build_grounded_fallback(workspace, user_message, citations))
+            reply = "\n\n".join(fallback_parts)
 
-        workspace.chat_history.append(
-            ChatMessage(
-                workspace_id=workspace.workspace_id,
-                role="assistant",
-                content=reply,
-                citations=citations[:5],
-            )
+        usage = self._build_token_usage(
+            prompt_text=system_prompt + "\n" + user_message,
+            completion_text=reply,
+            model_name=model_name,
+            raw_usage=raw_usage,
         )
 
-        import json
+        assistant_msg = ChatMessage(
+            workspace_id=workspace.workspace_id,
+            role="assistant",
+            content=reply,
+            citations=citations[:5],
+            usage=usage,
+            agent_id=agent.agent_id if agent else None,
+            agent_name=agent.name if agent else None,
+            thread_id=active_thread_id,
+        )
+        workspace.chat_history.append(assistant_msg)
+        if active_thread_id:
+            for thr in workspace.threads:
+                if thr.thread_id == active_thread_id:
+                    thr.messages.append(assistant_msg)
+                    break
 
         for token in re.split(r"(\s+)", reply):
             if token:
                 yield {"event": "token", "data": json.dumps({"token": token})}
+        yield {"event": "usage", "data": json.dumps(usage.model_dump())}
         yield {"event": "done", "data": "[DONE]"}
 
 

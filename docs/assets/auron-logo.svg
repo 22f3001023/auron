@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<line x1="38.33" y1="12.67" x2="38.33" y2="29.00" stroke="#059669" stroke-width="9.333333333333334" stroke-linecap="round"/>
+<line x1="38.33" y1="99.00" x2="38.33" y2="115.33" stroke="#059669" stroke-width="9.333333333333334" stroke-linecap="round"/>
+<line x1="12.67" y1="38.33" x2="29.00" y2="38.33" stroke="#059669" stroke-width="9.333333333333334" stroke-linecap="round"/>
+<line x1="99.00" y1="38.33" x2="115.33" y2="38.33" stroke="#059669" stroke-width="9.333333333333334" stroke-linecap="round"/>
+<line x1="64.00" y1="12.67" x2="64.00" y2="29.00" stroke="#059669" stroke-width="9.333333333333334" stroke-linecap="round"/>
+<line x1="64.00" y1="99.00" x2="64.00" y2="115.33" stroke="#059669" stroke-width="9.333333333333334" stroke-linecap="round"/>
+<line x1="12.67" y1="64.00" x2="29.00" y2="64.00" stroke="#059669" stroke-width="9.333333333333334" stroke-linecap="round"/>
+<line x1="99.00" y1="64.00" x2="115.33" y2="64.00" stroke="#059669" stroke-width="9.333333333333334" stroke-linecap="round"/>
+<line x1="89.67" y1="12.67" x2="89.67" y2="29.00" stroke="#059669" stroke-width="9.333333333333334" stroke-linecap="round"/>
+<line x1="89.67" y1="99.00" x2="89.67" y2="115.33" stroke="#059669" stroke-width="9.333333333333334" stroke-linecap="round"/>
+<line x1="12.67" y1="89.67" x2="29.00" y2="89.67" stroke="#059669" stroke-width="9.333333333333334" stroke-linecap="round"/>
+<line x1="99.00" y1="89.67" x2="115.33" y2="89.67" stroke="#059669" stroke-width="9.333333333333334" stroke-linecap="round"/>
+<rect x="26.666666666666668" y="26.666666666666668" width="74.66666666666667" height="74.66666666666667" rx="16.333333333333336" fill="#0F172A" stroke="#10B981" stroke-width="7.466666666666668"/>
+<rect x="39.733333333333334" y="39.733333333333334" width="48.53333333333334" height="48.53333333333334" rx="9.333333333333334" fill="#064E3B" stroke="#34D399" stroke-width="4.666666666666667"/>
+<polygon points="64.00,46.73 78.93,80.80 70.53,80.80 64.00,59.80 57.47,80.80 49.07,80.80" fill="#ECFDF5" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<line x1="56.07" y1="72.40" x2="71.93" y2="72.40" stroke="#34D399" stroke-width="6.066666666666667" stroke-linecap="round"/>
+</svg>

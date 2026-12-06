@@ -82,11 +82,78 @@ export interface MultiDayRun {
   status: "completed" | "active" | "checkpointed";
 }
 
+export interface TokenUsage {
+  prompt_tokens: number;
+  completion_tokens: number;
+  total_tokens: number;
+  prompt_k: number;
+  completion_k: number;
+  total_k: number;
+  estimated?: boolean;
+  cost_usd?: number | null;
+  model?: string | null;
+}
+
+export interface KnowledgeDocument {
+  doc_id: string;
+  filename: string;
+  content_type?: string;
+  size_bytes: number;
+  chunk_count: number;
+  uploaded_at: string;
+}
+
+export interface KnowledgeBase {
+  kb_id: string;
+  name: string;
+  description: string;
+  documents: KnowledgeDocument[];
+  created_at: string;
+  updated_at: string;
+}
+
+export interface AgentCapabilityMeta {
+  id: string;
+  label: string;
+  track: string;
+  description: string;
+}
+
+export interface VerticalAgent {
+  agent_id: string;
+  name: string;
+  slug: string;
+  vertical: string;
+  description: string;
+  system_prompt: string;
+  model?: string | null;
+  capabilities: string[];
+  knowledge_base_ids: string[];
+  created_at: string;
+  updated_at: string;
+}
+
+export interface ChatThread {
+  thread_id: string;
+  title: string;
+  created_at: string;
+  updated_at: string;
+  messages: ChatMessage[];
+}
+
 export interface Workspace {
   id: string;
-  sampleId: SampleId;
+  sampleId: SampleId | string;
   name: string;
   subtitle: string;
+  instructions?: string;
+  knowledgeBaseIds?: string[];
+  knowledge_base_ids?: string[];
+  defaultAgentId?: string | null;
+  default_agent_id?: string | null;
+  threads?: ChatThread[];
+  active_thread_id?: string | null;
+  is_sample?: boolean;
   runs: MultiDayRun[];
   dagNodes: PlanDagNode[];
   bidMatrix: BidMatrixRow[];
@@ -98,6 +165,10 @@ export interface Workspace {
     role: "user" | "assistant";
     content: string;
     timestamp: string;
+    usage?: TokenUsage | null;
+    agent_id?: string | null;
+    agent_name?: string | null;
+    thread_id?: string | null;
   }[];
 }
 
@@ -109,4 +180,8 @@ export interface ChatMessage {
   isStreaming?: boolean;
   showDagCard?: boolean;
   showUploadCard?: boolean;
+  usage?: TokenUsage | null;
+  agentId?: string | null;
+  agentName?: string | null;
+  threadId?: string | null;
 }

@@ -64,3 +64,42 @@ class CheckpointStore:
             self._memory[workspace_id] = ws
             return ws
         return None
+
+    async def list_all(self) -> list[Workspace]:
+        """List all persisted workspaces from memory and local JSON checkpoints."""
+        workspaces: dict[str, Workspace] = dict(self._memory)
+        for path in sorted(self.base_dir.glob("*.json")):
+            if path.name.startswith("kb_"):
+                continue
+            try:
+                ws = Workspace.model_validate_json(path.read_text(encoding="utf-8"))
+                self._memory[ws.workspace_id] = ws
+                workspaces[ws.workspace_id] = ws
+            except Exception:
+                continue
+        return sorted(workspaces.values(), key=lambda w: w.updated_at, reverse=True)
+
+    async def delete(self, workspace_id: str) -> bool:
+        """Delete a workspace from memory, local JSON, and PostgreSQL if configured."""
+        existed = workspace_id in self._memory
+        self._memory.pop(workspace_id, None)
+        path = self.base_dir / f"{workspace_id}.json"
+        if path.exists():
+            path.unlink()
+            existed = True
+
+        if self.database_url:
+            try:
+                import asyncpg
+
+                conn = await asyncpg.connect(self.database_url, timeout=2.0)
+                try:
+                    await conn.execute(
+                        "DELETE FROM amber_checkpoints WHERE workspace_id = $1",
+                        workspace_id,
+                    )
+                finally:
+                    await conn.close()
+            except Exception:
+                pass
+        return existed

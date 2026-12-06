@@ -129,6 +129,18 @@ class AuditReport(BaseModel):
     citations: list[Citation] = Field(default_factory=list)
 
 
+class TokenUsage(BaseModel):
+    prompt_tokens: int = 0
+    completion_tokens: int = 0
+    total_tokens: int = 0
+    prompt_k: float = 0.0
+    completion_k: float = 0.0
+    total_k: float = 0.0
+    estimated: bool = False
+    cost_usd: Optional[float] = None
+    model: Optional[str] = None
+
+
 class ChatMessage(BaseModel):
     message_id: str = Field(default_factory=lambda: new_id("msg"))
     workspace_id: str
@@ -136,6 +148,71 @@ class ChatMessage(BaseModel):
     content: str
     citations: list[Citation] = Field(default_factory=list)
     created_at: datetime = Field(default_factory=utc_now)
+    usage: Optional[TokenUsage] = None
+    agent_id: Optional[str] = None
+    agent_name: Optional[str] = None
+    thread_id: Optional[str] = None
+
+
+class ChatThread(BaseModel):
+    thread_id: str = Field(default_factory=lambda: new_id("thr"))
+    title: str = "New Thread"
+    created_at: datetime = Field(default_factory=utc_now)
+    updated_at: datetime = Field(default_factory=utc_now)
+    messages: list[ChatMessage] = Field(default_factory=list)
+
+
+class KnowledgeChunk(BaseModel):
+    chunk_id: str = Field(default_factory=lambda: new_id("chk"))
+    doc_id: str
+    kb_id: str
+    source_file: str
+    chunk_index: int = 0
+    content: str
+    embedding: Optional[list[float]] = None
+
+
+class KnowledgeDocument(BaseModel):
+    doc_id: str = Field(default_factory=lambda: new_id("doc"))
+    filename: str
+    content_type: str = "text/plain"
+    char_count: int = 0
+    chunk_count: int = 0
+    uploaded_at: datetime = Field(default_factory=utc_now)
+
+
+class KnowledgeBase(BaseModel):
+    kb_id: str = Field(default_factory=lambda: new_id("kb"))
+    name: str
+    description: str = ""
+    documents: list[KnowledgeDocument] = Field(default_factory=list)
+    chunks: list[KnowledgeChunk] = Field(default_factory=list)
+    created_at: datetime = Field(default_factory=utc_now)
+    updated_at: datetime = Field(default_factory=utc_now)
+
+
+class AgentCapability(str, Enum):
+    BID_LEVELER = "bid_leveler"
+    TRAP_AUDITOR = "trap_auditor"
+    OPENSANDBOX_VERIFY = "opensandbox_verify"
+    PDF_REPORT = "pdf_report"
+    KB_SEARCH = "kb_search"
+    DAG_PLANNER = "dag_planner"
+    MCP_TOOLS = "mcp_tools"
+
+
+class VerticalAgent(BaseModel):
+    agent_id: str = Field(default_factory=lambda: new_id("agt"))
+    name: str
+    slug: str
+    vertical: str = "general"
+    description: str = ""
+    system_prompt: str = ""
+    model: Optional[str] = None
+    capabilities: list[AgentCapability] = Field(default_factory=list)
+    knowledge_base_ids: list[str] = Field(default_factory=list)
+    created_at: datetime = Field(default_factory=utc_now)
+    updated_at: datetime = Field(default_factory=utc_now)
 
 
 class Workspace(BaseModel):
@@ -153,4 +230,10 @@ class Workspace(BaseModel):
     audit_report: Optional[AuditReport] = None
     chat_history: list[ChatMessage] = Field(default_factory=list)
     telemetry_logs: list[dict[str, Any]] = Field(default_factory=list)
+    instructions: str = ""
+    knowledge_base_ids: list[str] = Field(default_factory=list)
+    default_agent_id: Optional[str] = None
+    threads: list[ChatThread] = Field(default_factory=list)
+    active_thread_id: Optional[str] = None
+    is_sample: bool = False
 

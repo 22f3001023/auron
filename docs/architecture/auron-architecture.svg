@@ -1,0 +1,1185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2120" height="1510" viewBox="0 0 2120 1510">
+<rect width="100%" height="100%" fill="#F8FAFC"/>
+<defs>
+<marker id="arr_334155" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+<marker id="arr_334155_start" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 1 L 0 5 L 10 9 z" fill="#334155"/></marker>
+<marker id="arr_2563EB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker>
+<marker id="arr_2563EB_start" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 1 L 0 5 L 10 9 z" fill="#2563EB"/></marker>
+<marker id="arr_4F46E5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#4F46E5"/></marker>
+<marker id="arr_4F46E5_start" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 1 L 0 5 L 10 9 z" fill="#4F46E5"/></marker>
+<marker id="arr_7C3AED" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/></marker>
+<marker id="arr_7C3AED_start" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 1 L 0 5 L 10 9 z" fill="#7C3AED"/></marker>
+<marker id="arr_0D9488" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/></marker>
+<marker id="arr_0D9488_start" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 1 L 0 5 L 10 9 z" fill="#0D9488"/></marker>
+<marker id="arr_D97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/></marker>
+<marker id="arr_D97706_start" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 1 L 0 5 L 10 9 z" fill="#D97706"/></marker>
+<marker id="arr_E11D48" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/></marker>
+<marker id="arr_E11D48_start" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 1 L 0 5 L 10 9 z" fill="#E11D48"/></marker>
+</defs>
+<line x1="50.08" y1="24.17" x2="50.08" y2="31.75" stroke="#059669" stroke-width="4.333333333333333" stroke-linecap="round"/>
+<line x1="50.08" y1="64.25" x2="50.08" y2="71.83" stroke="#059669" stroke-width="4.333333333333333" stroke-linecap="round"/>
+<line x1="38.17" y1="36.08" x2="45.75" y2="36.08" stroke="#059669" stroke-width="4.333333333333333" stroke-linecap="round"/>
+<line x1="78.25" y1="36.08" x2="85.83" y2="36.08" stroke="#059669" stroke-width="4.333333333333333" stroke-linecap="round"/>
+<line x1="62.00" y1="24.17" x2="62.00" y2="31.75" stroke="#059669" stroke-width="4.333333333333333" stroke-linecap="round"/>
+<line x1="62.00" y1="64.25" x2="62.00" y2="71.83" stroke="#059669" stroke-width="4.333333333333333" stroke-linecap="round"/>
+<line x1="38.17" y1="48.00" x2="45.75" y2="48.00" stroke="#059669" stroke-width="4.333333333333333" stroke-linecap="round"/>
+<line x1="78.25" y1="48.00" x2="85.83" y2="48.00" stroke="#059669" stroke-width="4.333333333333333" stroke-linecap="round"/>
+<line x1="73.92" y1="24.17" x2="73.92" y2="31.75" stroke="#059669" stroke-width="4.333333333333333" stroke-linecap="round"/>
+<line x1="73.92" y1="64.25" x2="73.92" y2="71.83" stroke="#059669" stroke-width="4.333333333333333" stroke-linecap="round"/>
+<line x1="38.17" y1="59.92" x2="45.75" y2="59.92" stroke="#059669" stroke-width="4.333333333333333" stroke-linecap="round"/>
+<line x1="78.25" y1="59.92" x2="85.83" y2="59.92" stroke="#059669" stroke-width="4.333333333333333" stroke-linecap="round"/>
+<rect x="44.666666666666664" y="30.666666666666664" width="34.666666666666664" height="34.666666666666664" rx="7.583333333333333" fill="#0F172A" stroke="#10B981" stroke-width="3.466666666666667"/>
+<rect x="50.733333333333334" y="36.733333333333334" width="22.53333333333333" height="22.53333333333333" rx="4.333333333333333" fill="#064E3B" stroke="#34D399" stroke-width="2.1666666666666665"/>
+<polygon points="62.00,39.98 68.93,55.80 65.03,55.80 62.00,46.05 58.97,55.80 55.07,55.80" fill="#ECFDF5" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<line x1="58.32" y1="51.90" x2="65.68" y2="51.90" stroke="#34D399" stroke-width="2.8166666666666664" stroke-linecap="round"/>
+<text x="102" y="48" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="25" font-weight="700" fill="#0F172A" text-anchor="start">Auron (AURAON) — Current Architecture &amp; Scalable Enterprise Blueprint</text>
+<text x="102" y="74" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Cloud-Agnostic Containerized Runtime  •  Implemented Core (Next.js + FastAPI/FastMCP + Rust + PostgreSQL)  •  Future: M365, Google Workspace &amp; 5 Data Warehouses</text>
+<rect x="1424" y="20" width="660" height="62" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<rect x="1442" y="36" width="22" height="16" rx="4" fill="#ECFDF5" stroke="#059669" stroke-width="2.0"/>
+<text x="1472" y="48" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="700" fill="#0F172A" text-anchor="start">Implemented Today</text>
+<rect x="1622" y="36" width="22" height="16" rx="4" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2.0" stroke-dasharray="8,5"/>
+<text x="1652" y="48" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="700" fill="#0F172A" text-anchor="start">Future / Scale-Out</text>
+<rect x="1820" y="34" width="65.0" height="19.0" rx="9.5" fill="#DCFCE7" stroke="#DCFCE7" stroke-width="0.5"/>
+<text x="1828.0" y="46.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#166534" text-anchor="start">CURRENT</text>
+<rect x="1910" y="34" width="56.5" height="19.0" rx="9.5" fill="#EDE9FE" stroke="#EDE9FE" stroke-width="0.5"/>
+<text x="1918.0" y="46.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#5B21B6" text-anchor="start">FUTURE</text>
+<text x="1442" y="70" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10.5" font-weight="400" fill="#64748B" text-anchor="start">Auth Rule: M365 &amp; Google Workspace use delegated OAuth2 (UI only) • Warehouses use read-only SQL via MCP</text>
+<rect x="36" y="102" width="370" height="126" rx="10.0" fill="#ECFDF5" stroke="#059669" stroke-width="2.0"/>
+<rect x="329.5" y="113.0" width="62.5" height="19.0" rx="9.5" fill="#DCFCE7" stroke="#DCFCE7" stroke-width="0.5"/>
+<text x="337.5" y="125.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#166534" text-anchor="start">UI ENTRY</text>
+<text x="50.0" y="131.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="15" font-weight="700" fill="#047857" text-anchor="start">Interactive Users &amp; Browser</text>
+<text x="50.0" y="156.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Procurement</text>
+<text x="122.5" y="156.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">teams,</text>
+<text x="162.0" y="156.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">site</text>
+<text x="184.0" y="156.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">engineers</text>
+<text x="240.0" y="156.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="251.5" y="156.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">bid</text>
+<text x="271.0" y="156.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">reviewers</text>
+<text x="50.0" y="175.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="700" fill="#334155" text-anchor="start">Current:</text>
+<text x="101.0" y="175.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Open</text>
+<text x="134.0" y="175.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">local</text>
+<text x="162.0" y="175.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">or</text>
+<text x="176.5" y="175.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">hosted</text>
+<text x="216.0" y="175.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Command</text>
+<text x="275.0" y="175.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Center</text>
+<text x="315.0" y="175.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">UI</text>
+<text x="50.0" y="194.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="700" fill="#334155" text-anchor="start">Future:</text>
+<text x="95.0" y="194.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">OIDC</text>
+<text x="128.5" y="194.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">/</text>
+<text x="135.5" y="194.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">OAuth2</text>
+<text x="179.5" y="194.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">login</text>
+<text x="208.5" y="194.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">grants</text>
+<text x="245.5" y="194.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">delegated</text>
+<text x="301.5" y="194.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">M365</text>
+<text x="335.0" y="194.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="346.5" y="194.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Google</text>
+<text x="50.0" y="211.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">tokens</text>
+<rect x="472" y="102" width="1612" height="126" rx="12" fill="#FAF5FF" stroke="#7C3AED" stroke-width="2.0" stroke-dasharray="8,5"/>
+<text x="486.0" y="131.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="15" font-weight="700" fill="#6D28D9" text-anchor="start">External AI Consumers &amp; Agent Protocols (Headless / Service-Auth Entry)</text>
+<rect x="492" y="138" width="352" height="76" rx="10.0" fill="#FFFFFF" stroke="#059669" stroke-width="2.0"/>
+<rect x="502" y="145" width="22" height="22" rx="5.5" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.2"/>
+<line x1="507.96" y1="151.88" x2="518.04" y2="156.00" stroke="#6D28D9" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="507.96" y1="160.12" x2="518.04" y2="156.00" stroke="#6D28D9" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<circle cx="507.9583333333333" cy="151.875" r="2.5666666666666664" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.0"/>
+<circle cx="507.9583333333333" cy="160.125" r="2.5666666666666664" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.0"/>
+<circle cx="518.0416666666666" cy="156.0" r="2.9333333333333336" fill="#4F46E5" stroke="#FFFFFF" stroke-width="1.0"/>
+<rect x="769.0" y="145" width="65.0" height="19.0" rx="9.5" fill="#DCFCE7" stroke="#DCFCE7" stroke-width="0.5"/>
+<text x="777.0" y="157.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#166534" text-anchor="start">CURRENT</text>
+<text x="533.0" y="161.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#047857" text-anchor="start">Amber / External MCP Clients</text>
+<text x="502" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">FastMCP:</text>
+<text x="559.0" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">amber-procurement</text>
+<text x="668.0" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">(stdio</text>
+<text x="701.0" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">-&gt;</text>
+<text x="715.5" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">HTTP/SSE)</text>
+<rect x="862" y="138" width="368" height="76" rx="10.0" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.0" stroke-dasharray="8,5"/>
+<rect x="872" y="145" width="22" height="22" rx="5.5" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.2"/>
+<line x1="877.96" y1="151.88" x2="888.04" y2="156.00" stroke="#6D28D9" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="877.96" y1="160.12" x2="888.04" y2="156.00" stroke="#6D28D9" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<circle cx="877.9583333333334" cy="151.875" r="2.5666666666666664" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.0"/>
+<circle cx="877.9583333333334" cy="160.125" r="2.5666666666666664" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.0"/>
+<circle cx="888.0416666666666" cy="156.0" r="2.9333333333333336" fill="#4F46E5" stroke="#FFFFFF" stroke-width="1.0"/>
+<rect x="1163.5" y="145" width="56.5" height="19.0" rx="9.5" fill="#EDE9FE" stroke="#EDE9FE" stroke-width="0.5"/>
+<text x="1171.5" y="157.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#5B21B6" text-anchor="start">FUTURE</text>
+<text x="903.0" y="161.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#6D28D9" text-anchor="start">External Agent / A2A Consumers</text>
+<text x="872" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Service-scoped</text>
+<text x="958.0" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">tokens</text>
+<text x="997.0" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">·</text>
+<text x="1004.5" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Plan</text>
+<text x="1032.0" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">DAG,</text>
+<text x="1065.0" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Bid</text>
+<text x="1086.0" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Audit</text>
+<text x="1117.5" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="1129.0" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">KB</text>
+<rect x="1248" y="138" width="386" height="76" rx="10.0" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.0"/>
+<line x1="1263.96" y1="145.92" x2="1263.96" y2="149.12" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="1263.96" y1="162.88" x2="1263.96" y2="166.08" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="1258.92" y1="150.96" x2="1262.12" y2="150.96" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="1275.88" y1="150.96" x2="1279.08" y2="150.96" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="1269.00" y1="145.92" x2="1269.00" y2="149.12" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="1269.00" y1="162.88" x2="1269.00" y2="166.08" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="1258.92" y1="156.00" x2="1262.12" y2="156.00" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="1275.88" y1="156.00" x2="1279.08" y2="156.00" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="1274.04" y1="145.92" x2="1274.04" y2="149.12" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="1274.04" y1="162.88" x2="1274.04" y2="166.08" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="1258.92" y1="161.04" x2="1262.12" y2="161.04" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="1275.88" y1="161.04" x2="1279.08" y2="161.04" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<rect x="1261.6666666666667" y="148.66666666666666" width="14.666666666666666" height="14.666666666666666" rx="3.208333333333333" fill="#0F172A" stroke="#10B981" stroke-width="1.4666666666666668"/>
+<rect x="1264.2333333333333" y="151.23333333333332" width="9.533333333333333" height="9.533333333333333" rx="1.8333333333333333" fill="#064E3B" stroke="#34D399" stroke-width="0.9166666666666666"/>
+<polygon points="1269.00,152.61 1271.93,159.30 1270.28,159.30 1269.00,155.18 1267.72,159.30 1266.07,159.30" fill="#ECFDF5" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<line x1="1267.44" y1="157.65" x2="1270.56" y2="157.65" stroke="#34D399" stroke-width="1.1916666666666667" stroke-linecap="round"/>
+<rect x="1559.0" y="145" width="65.0" height="19.0" rx="9.5" fill="#DCFCE7" stroke="#DCFCE7" stroke-width="0.5"/>
+<text x="1567.0" y="157.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#166534" text-anchor="start">CURRENT</text>
+<text x="1289.0" y="161.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#1D4ED8" text-anchor="start">Vertical Agent Catalog (Scoped)</text>
+<text x="1258" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Bid</text>
+<text x="1279.0" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Auditor</text>
+<text x="1321.5" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">·</text>
+<text x="1329.0" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">DAG</text>
+<text x="1358.5" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Orchestrator</text>
+<text x="1429.0" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">·</text>
+<text x="1436.5" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Custom</text>
+<text x="1481.5" y="185.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Agents</text>
+<rect x="1652" y="138" width="412" height="76" rx="10.0" fill="#FEFCE8" stroke="#CA8A04" stroke-width="2.0"/>
+<rect x="1662" y="145" width="22" height="22" rx="5.0" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.0"/>
+<polygon points="1673.00,148.67 1679.42,151.60 1678.13,158.75 1673.00,163.79 1667.87,158.75 1666.58,151.60" fill="#D97706" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<rect x="1670.6166666666666" y="155.54166666666666" width="4.766666666666667" height="4.3999999999999995" rx="1.0" fill="#FFFFFF" stroke="none" stroke-width="2.0"/>
+<text x="1693.0" y="161" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#A16207" text-anchor="start">Delegation &amp; Security Boundary</text>
+<text x="1662" y="184" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Headless</text>
+<text x="1711.0" y="184" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">MCP/A2A</text>
+<text x="1762.5" y="184" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">callers</text>
+<text x="1797.5" y="184" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">have</text>
+<text x="1824.5" y="184" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">NO</text>
+<text x="1844.0" y="184" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">delegated</text>
+<text x="1895.5" y="184" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">user</text>
+<text x="1920.0" y="184" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">tokens.</text>
+<rect x="36" y="270" width="370" height="172" rx="10.0" fill="#ECFDF5" stroke="#059669" stroke-width="2.0"/>
+<circle cx="63.0" cy="294.0" r="12.133333333333331" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+<line x1="58.45" y1="299.20" x2="58.45" y2="288.80" stroke="#FFFFFF" stroke-width="2.275" stroke-linecap="round"/>
+<line x1="58.45" y1="288.80" x2="67.98" y2="299.63" stroke="#FFFFFF" stroke-width="2.275" stroke-linecap="round"/>
+<line x1="67.55" y1="296.17" x2="67.55" y2="288.80" stroke="#FFFFFF" stroke-width="2.275" stroke-linecap="round"/>
+<rect x="327.0" y="281.0" width="65.0" height="19.0" rx="9.5" fill="#DCFCE7" stroke="#DCFCE7" stroke-width="0.5"/>
+<text x="335.0" y="293.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#166534" text-anchor="start">CURRENT</text>
+<text x="85.0" y="299.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="15" font-weight="700" fill="#047857" text-anchor="start">Auron Command Center UI</text>
+<text x="50.0" y="324.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="700" fill="#334155" text-anchor="start">Next.js</text>
+<text x="93.0" y="324.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="700" fill="#334155" text-anchor="start">(:3000)</text>
+<text x="135.0" y="324.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="142.5" y="324.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">App</text>
+<text x="168.0" y="324.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Router</text>
+<text x="208.0" y="324.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">+</text>
+<text x="218.5" y="324.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">TypeScript</text>
+<text x="50.0" y="343.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="57.5" y="343.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Chat</text>
+<text x="86.5" y="343.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Center</text>
+<text x="126.5" y="343.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">(SSE</text>
+<text x="158.0" y="343.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">token</text>
+<text x="191.0" y="343.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">streaming</text>
+<text x="247.0" y="343.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">+</text>
+<text x="257.5" y="343.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">citations)</text>
+<text x="50.0" y="362.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="57.5" y="362.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Plan</text>
+<text x="85.0" y="362.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">DAG</text>
+<text x="114.5" y="362.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Card</text>
+<text x="144.0" y="362.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">+</text>
+<text x="154.5" y="362.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Inspector</text>
+<text x="208.0" y="362.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Drawer</text>
+<text x="250.5" y="362.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">+</text>
+<text x="261.0" y="362.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">PDF</text>
+<text x="288.5" y="362.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Export</text>
+<text x="50.0" y="381.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="57.5" y="381.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Knowledge</text>
+<text x="120.5" y="381.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Base</text>
+<text x="151.5" y="381.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Modal</text>
+<text x="187.5" y="381.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="199.0" y="381.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Vertical</text>
+<text x="242.0" y="381.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Agents</text>
+<text x="283.5" y="381.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Modal</text>
+<text x="50.0" y="400.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="57.5" y="400.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Upload</text>
+<text x="99.0" y="400.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Dropzone</text>
+<text x="154.5" y="400.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">(site</text>
+<text x="180.5" y="400.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">photos,</text>
+<text x="223.5" y="400.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">voice,</text>
+<text x="258.5" y="400.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">PDF/XLSX)</text>
+<rect x="36" y="470" width="370" height="142" rx="10.0" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.0" stroke-dasharray="8,5"/>
+<rect x="50.0" y="481.0" width="24" height="24" rx="5.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
+<rect x="53.8" y="484.8" width="7.4" height="7.4" rx="0.8" fill="#F25022" stroke="none" stroke-width="2.0"/>
+<rect x="62.599999999999994" y="484.8" width="7.4" height="7.4" rx="0.8" fill="#7FBA00" stroke="none" stroke-width="2.0"/>
+<rect x="53.8" y="493.59999999999997" width="7.4" height="7.4" rx="0.8" fill="#00A4EF" stroke="none" stroke-width="2.0"/>
+<rect x="62.599999999999994" y="493.59999999999997" width="7.4" height="7.4" rx="0.8" fill="#FFB900" stroke="none" stroke-width="2.0"/>
+<rect x="335.5" y="481.0" width="56.5" height="19.0" rx="9.5" fill="#EDE9FE" stroke="#EDE9FE" stroke-width="0.5"/>
+<text x="343.5" y="493.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#5B21B6" text-anchor="start">FUTURE</text>
+<text x="83.0" y="499.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="15" font-weight="700" fill="#0F766E" text-anchor="start">Identity &amp; OAuth2 Providers</text>
+<text x="50.0" y="524.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="700" fill="#334155" text-anchor="start">Microsoft</text>
+<text x="107.5" y="524.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="700" fill="#334155" text-anchor="start">Entra</text>
+<text x="141.5" y="524.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="700" fill="#334155" text-anchor="start">ID</text>
+<text x="157.0" y="524.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="168.5" y="524.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="700" fill="#334155" text-anchor="start">Google</text>
+<text x="213.5" y="524.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="700" fill="#334155" text-anchor="start">Identity</text>
+<text x="50.0" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="57.5" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">OIDC</text>
+<text x="91.0" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">SSO</text>
+<text x="120.0" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">authentication</text>
+<text x="198.0" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">for</text>
+<text x="216.0" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Command</text>
+<text x="275.0" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Center</text>
+<text x="315.0" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">UI</text>
+<text x="50.0" y="562.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="57.5" y="562.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Short-lived</text>
+<text x="118.5" y="562.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">user-delegated</text>
+<text x="202.0" y="562.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">OAuth2</text>
+<text x="246.0" y="562.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">tokens</text>
+<text x="50.0" y="581.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="57.5" y="581.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Scoped</text>
+<text x="101.5" y="581.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">to</text>
+<text x="115.0" y="581.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">MS</text>
+<text x="136.5" y="581.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Graph</text>
+<text x="173.5" y="581.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="185.0" y="581.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Google</text>
+<text x="227.0" y="581.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Workspace</text>
+<text x="290.5" y="581.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">APIs</text>
+<rect x="36" y="638" width="370" height="186" rx="10.0" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.0" stroke-dasharray="8,5"/>
+<text x="50.0" y="666.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="14" font-weight="700" fill="#0F766E" text-anchor="start">M365 &amp; Google Workspace Policy</text>
+<text x="50.0" y="690.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Live</text>
+<text x="77.5" y="690.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Delegated</text>
+<text x="138.5" y="690.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Queries</text>
+<text x="186.5" y="690.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Only</text>
+<text x="216.5" y="690.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">(No</text>
+<text x="240.0" y="690.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">KB</text>
+<text x="261.0" y="690.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Copy)</text>
+<text x="50.0" y="708.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="57.5" y="708.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Agents</text>
+<text x="99.0" y="708.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">query</text>
+<text x="132.5" y="708.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Mail,</text>
+<text x="161.5" y="708.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Drive,</text>
+<text x="196.5" y="708.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">SharePoint,</text>
+<text x="262.5" y="708.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Calendar</text>
+<text x="315.0" y="708.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="326.5" y="708.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Teams</text>
+<text x="365.5" y="708.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">at</text>
+<text x="50.0" y="725.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">runtime</text>
+<text x="93.5" y="725.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">on</text>
+<text x="110.5" y="725.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">the</text>
+<text x="130.5" y="725.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">signed-in</text>
+<text x="182.5" y="725.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">user&#x27;s</text>
+<text x="217.5" y="725.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">behalf.</text>
+<text x="50.0" y="743.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="57.5" y="743.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">No</text>
+<text x="76.5" y="743.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">background</text>
+<text x="142.5" y="743.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">replication</text>
+<text x="200.5" y="743.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">of</text>
+<text x="214.5" y="743.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">private</text>
+<text x="254.0" y="743.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">workspace</text>
+<text x="315.0" y="743.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">files</text>
+<text x="340.0" y="743.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">into</text>
+<text x="50.0" y="760.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">shared</text>
+<text x="90.0" y="760.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Postgres</text>
+<text x="141.0" y="760.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">KBs.</text>
+<text x="50.0" y="778.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="57.5" y="778.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Preserves</text>
+<text x="115.0" y="778.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">source</text>
+<text x="154.5" y="778.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">ACLs</text>
+<text x="188.0" y="778.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">and</text>
+<text x="211.5" y="778.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">tenant</text>
+<text x="248.5" y="778.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">permissions.</text>
+<rect x="36" y="850" width="370" height="204" rx="10.0" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.0"/>
+<rect x="50.0" y="861.0" width="24" height="24" rx="6.0" fill="#336791" stroke="#1E3A8A" stroke-width="1.2"/>
+<rect x="55.0" y="867.0" width="14.0" height="12.0" rx="3.5" fill="#FFFFFF" stroke="none" stroke-width="2.0"/>
+<line x1="55.50" y1="870.50" x2="68.50" y2="870.50" stroke="#336791" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="55.50" y1="874.50" x2="68.50" y2="874.50" stroke="#336791" stroke-width="1.4" stroke-linecap="round"/>
+<text x="62.0" y="879.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="7.2" font-weight="700" fill="#1E3A8A" text-anchor="middle">PG</text>
+<text x="83.0" y="878.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="14" font-weight="700" fill="#1D4ED8" text-anchor="start">System-Owned KB on PostgreSQL</text>
+<text x="50.0" y="902.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Built-In</text>
+<text x="95.0" y="902.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">KB</text>
+<text x="116.0" y="902.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Creation</text>
+<text x="168.0" y="902.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">&amp;</text>
+<text x="180.0" y="902.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Retrieval</text>
+<text x="50.0" y="920.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">1.</text>
+<text x="63.5" y="920.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Upload</text>
+<text x="105.0" y="920.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">.pdf,</text>
+<text x="132.0" y="920.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">.xlsx,</text>
+<text x="163.0" y="920.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">.csv,</text>
+<text x="190.5" y="920.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">.md,</text>
+<text x="217.5" y="920.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">.txt</text>
+<text x="237.0" y="920.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">via</text>
+<text x="256.0" y="920.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">UI/API</text>
+<text x="50.0" y="939.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">2.</text>
+<text x="63.5" y="939.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Extract</text>
+<text x="104.5" y="939.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">text</text>
+<text x="127.5" y="939.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="139.0" y="939.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">slide-chunk</text>
+<text x="203.0" y="939.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">(500c</text>
+<text x="236.5" y="939.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">/</text>
+<text x="243.5" y="939.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">80c</text>
+<text x="266.5" y="939.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">overlap)</text>
+<text x="50.0" y="957.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">3.</text>
+<text x="63.5" y="957.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Persist</text>
+<text x="104.0" y="957.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">in</text>
+<text x="117.0" y="957.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Postgres</text>
+<text x="168.0" y="957.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">(auron_knowledge_bases)</text>
+<text x="50.0" y="976.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">4.</text>
+<text x="63.5" y="976.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Retrieve</text>
+<text x="111.5" y="976.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">via</text>
+<text x="130.5" y="976.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">BM25/TF-IDF</text>
+<text x="206.5" y="976.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">+</text>
+<text x="217.0" y="976.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">cosine</text>
+<text x="255.0" y="976.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">similarity</text>
+<text x="50.0" y="994.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Scale</text>
+<text x="85.0" y="994.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Path:</text>
+<text x="118.5" y="994.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Normalized</text>
+<text x="182.5" y="994.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">kb_chunks</text>
+<text x="243.5" y="994.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">+</text>
+<text x="254.0" y="994.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">pgvector</text>
+<text x="304.0" y="994.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">HNSW</text>
+<text x="344.5" y="994.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">+</text>
+<text x="355.0" y="994.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">GIN</text>
+<text x="50.0" y="1011.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">FTS</text>
+<text x="76.0" y="1011.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">inside</text>
+<text x="111.0" y="1011.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">the</text>
+<text x="131.0" y="1011.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">same</text>
+<text x="164.0" y="1011.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">PostgreSQL</text>
+<text x="233.0" y="1011.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">cluster.</text>
+<rect x="472" y="270" width="1612" height="784" rx="14" fill="#F8FAFC" stroke="#2563EB" stroke-width="2.0" stroke-dasharray="8,5"/>
+<rect x="486.0" y="281.0" width="24" height="24" rx="5.0" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.0"/>
+<rect x="491.0" y="292.0" width="3.8" height="3.6" rx="0.6" fill="#2563EB" stroke="none" stroke-width="2.0"/>
+<rect x="495.5" y="292.0" width="3.8" height="3.6" rx="0.6" fill="#2563EB" stroke="none" stroke-width="2.0"/>
+<rect x="500.0" y="292.0" width="3.8" height="3.6" rx="0.6" fill="#2563EB" stroke="none" stroke-width="2.0"/>
+<rect x="495.5" y="287.5" width="3.8" height="3.6" rx="0.6" fill="#2563EB" stroke="none" stroke-width="2.0"/>
+<rect x="500.0" y="287.5" width="3.8" height="3.6" rx="0.6" fill="#2563EB" stroke="none" stroke-width="2.0"/>
+<polygon points="490.00,296.80 506.00,296.80 503.80,300.50 492.00,300.50" fill="#1D4ED8" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="519.0" y="299.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="15" font-weight="700" fill="#1D4ED8" text-anchor="start">Cloud-Agnostic Containerized Production Runtime (Docker / Podman / Kubernetes / Container Platform)</text>
+<rect x="492" y="314" width="240" height="102" rx="10.0" fill="#FFFBEB" stroke="#D97706" stroke-width="2.0" stroke-dasharray="8,5"/>
+<rect x="502" y="321" width="22" height="22" rx="5.0" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.0"/>
+<polygon points="513.00,324.67 519.42,327.60 518.13,334.75 513.00,339.79 507.87,334.75 506.58,327.60" fill="#D97706" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<rect x="510.6166666666667" y="331.5416666666667" width="4.766666666666667" height="4.3999999999999995" rx="1.0" fill="#FFFFFF" stroke="none" stroke-width="2.0"/>
+<rect x="672.0" y="321" width="50.0" height="19.0" rx="9.5" fill="#FEF3C7" stroke="#FEF3C7" stroke-width="0.5"/>
+<text x="680.0" y="333.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#92400E" text-anchor="start">SCALE</text>
+<text x="533.0" y="337.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#B45309" text-anchor="start">TLS Ingress /</text>
+<text x="533.0" y="355.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#B45309" text-anchor="start">Gateway</text>
+<text x="502" y="378.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">HTTPS</text>
+<text x="541.0" y="378.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">:443</text>
+<text x="565.5" y="378.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="572.5" y="378.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">SSE</text>
+<text x="597.5" y="378.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">stream</text>
+<text x="502" y="396.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Rate</text>
+<text x="528.0" y="396.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">limit</text>
+<text x="550.5" y="396.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="561.0" y="396.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">OIDC</text>
+<text x="591.5" y="396.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">/</text>
+<text x="598.0" y="396.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">service</text>
+<text x="636.0" y="396.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">check</text>
+<rect x="750" y="314" width="236" height="102" rx="10.0" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.0"/>
+<circle cx="771.0" cy="332.0" r="10.266666666666666" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+<line x1="767.15" y1="336.40" x2="767.15" y2="327.60" stroke="#FFFFFF" stroke-width="1.925" stroke-linecap="round"/>
+<line x1="767.15" y1="327.60" x2="775.22" y2="336.77" stroke="#FFFFFF" stroke-width="1.925" stroke-linecap="round"/>
+<line x1="774.85" y1="333.83" x2="774.85" y2="327.60" stroke="#FFFFFF" stroke-width="1.925" stroke-linecap="round"/>
+<rect x="911.0" y="321" width="65.0" height="19.0" rx="9.5" fill="#DCFCE7" stroke="#DCFCE7" stroke-width="0.5"/>
+<text x="919.0" y="333.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#166534" text-anchor="start">CURRENT</text>
+<text x="791.0" y="337.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#1D4ED8" text-anchor="start">Frontend</text>
+<text x="791.0" y="355.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#1D4ED8" text-anchor="start">Container</text>
+<text x="760" y="378.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Next.js</text>
+<text x="796.5" y="378.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">(:3000)</text>
+<text x="760" y="396.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">UI</text>
+<text x="774.0" y="396.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="784.5" y="396.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">/api</text>
+<text x="805.0" y="396.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">-&gt;</text>
+<text x="818.0" y="396.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Backend</text>
+<text x="864.0" y="396.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">proxy</text>
+<rect x="1004" y="314" width="348" height="102" rx="10.0" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.0"/>
+<circle cx="1025.0" cy="332.0" r="10.266666666666666" fill="#059669" stroke="#047857" stroke-width="1.2"/>
+<polygon points="1026.28,325.77 1020.78,332.73 1024.82,332.73 1023.53,338.23 1029.40,331.27 1025.28,331.27" fill="#FFFFFF" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<rect x="1277.0" y="321" width="65.0" height="19.0" rx="9.5" fill="#DCFCE7" stroke="#DCFCE7" stroke-width="0.5"/>
+<text x="1285.0" y="333.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#166534" text-anchor="start">CURRENT</text>
+<text x="1045.0" y="337.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#1D4ED8" text-anchor="start">Backend API &amp; FastMCP</text>
+<text x="1014" y="361.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">FastAPI</text>
+<text x="1056.0" y="361.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">(:8000)</text>
+<text x="1094.0" y="361.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">+</text>
+<text x="1103.5" y="361.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">amber-procurement</text>
+<text x="1203.0" y="361.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">MCP</text>
+<text x="1014" y="379.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">SSE</text>
+<text x="1039.0" y="379.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">chat,</text>
+<text x="1066.0" y="379.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">projects,</text>
+<text x="1110.5" y="379.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">uploads,</text>
+<text x="1155.0" y="379.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">KBs,</text>
+<text x="1181.0" y="379.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">agents,</text>
+<text x="1220.0" y="379.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">PDF</text>
+<rect x="1370" y="314" width="346" height="102" rx="10.0" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2.0"/>
+<circle cx="1391.0" cy="332.0" r="9.35" fill="#3730A3" stroke="#4F46E5" stroke-width="1.5"/>
+<circle cx="1400.7166666666667" cy="332.0" r="1.8333333333333333" fill="#3730A3" stroke="none" stroke-width="1.5"/>
+<circle cx="1397.8707208905294" cy="338.8707208905293" r="1.8333333333333333" fill="#3730A3" stroke="none" stroke-width="1.5"/>
+<circle cx="1391.0" cy="341.71666666666664" r="1.8333333333333333" fill="#3730A3" stroke="none" stroke-width="1.5"/>
+<circle cx="1384.1292791094706" cy="338.8707208905293" r="1.8333333333333333" fill="#3730A3" stroke="none" stroke-width="1.5"/>
+<circle cx="1381.2833333333333" cy="332.0" r="1.8333333333333333" fill="#3730A3" stroke="none" stroke-width="1.5"/>
+<circle cx="1384.1292791094706" cy="325.1292791094707" r="1.8333333333333333" fill="#3730A3" stroke="none" stroke-width="1.5"/>
+<circle cx="1391.0" cy="322.28333333333336" r="1.8333333333333333" fill="#3730A3" stroke="none" stroke-width="1.5"/>
+<circle cx="1397.8707208905294" cy="325.1292791094707" r="1.8333333333333333" fill="#3730A3" stroke="none" stroke-width="1.5"/>
+<circle cx="1391.0" cy="332.0" r="6.966666666666666" fill="#EEF2FF" stroke="#3730A3" stroke-width="1.2"/>
+<text x="1391.0" y="335.85" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10.541666666666666" font-weight="700" fill="#3730A3" text-anchor="middle">R</text>
+<rect x="1641.0" y="321" width="65.0" height="19.0" rx="9.5" fill="#DCFCE7" stroke="#DCFCE7" stroke-width="0.5"/>
+<text x="1649.0" y="333.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#166534" text-anchor="start">CURRENT</text>
+<text x="1411.0" y="337.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#3730A3" text-anchor="start">auron-core (Rust / Axum)</text>
+<text x="1380" y="361.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">HTTP</text>
+<text x="1411.5" y="361.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">(:8080)</text>
+<text x="1449.5" y="361.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="1456.5" y="361.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">deadpool_postgres</text>
+<text x="1380" y="379.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">rust_decimal</text>
+<text x="1445.5" y="379.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">bid</text>
+<text x="1463.0" y="379.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">leveler,</text>
+<text x="1501.0" y="379.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">diff</text>
+<text x="1519.0" y="379.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="1529.5" y="379.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">durable</text>
+<text x="1569.0" y="379.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">DAG</text>
+<rect x="1736" y="314" width="328" height="102" rx="10.0" fill="#FFFBEB" stroke="#D97706" stroke-width="2.0" stroke-dasharray="8,5"/>
+<rect x="1746" y="321" width="22" height="22" rx="5.0" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.0"/>
+<polygon points="1757.00,324.67 1763.42,327.60 1762.13,334.75 1757.00,339.79 1751.87,334.75 1750.58,327.60" fill="#D97706" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<rect x="1754.6166666666666" y="331.5416666666667" width="4.766666666666667" height="4.3999999999999995" rx="1.0" fill="#FFFFFF" stroke="none" stroke-width="2.0"/>
+<rect x="2004.0" y="321" width="50.0" height="19.0" rx="9.5" fill="#FEF3C7" stroke="#FEF3C7" stroke-width="0.5"/>
+<text x="2012.0" y="333.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#92400E" text-anchor="start">SCALE</text>
+<text x="1777.0" y="337.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#B45309" text-anchor="start">Secrets &amp; Observability</text>
+<text x="1746" y="361.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Vault</text>
+<text x="1773.5" y="361.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">/</text>
+<text x="1780.0" y="361.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Secrets</text>
+<text x="1820.5" y="361.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Manager</text>
+<text x="1867.5" y="361.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">(API,</text>
+<text x="1895.0" y="361.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">OAuth,</text>
+<text x="1932.0" y="361.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">DB</text>
+<text x="1950.5" y="361.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">keys)</text>
+<text x="1746" y="379.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Logs,</text>
+<text x="1776.0" y="379.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">OTel</text>
+<text x="1801.5" y="379.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">traces</text>
+<text x="1834.5" y="379.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="1845.0" y="379.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">token/cost</text>
+<text x="1898.0" y="379.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">metrics</text>
+<rect x="492" y="442" width="1224" height="264" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="2.0"/>
+<line x1="512.50" y1="454.00" x2="512.50" y2="457.50" stroke="#059669" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="512.50" y1="472.50" x2="512.50" y2="476.00" stroke="#059669" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="507.00" y1="459.50" x2="510.50" y2="459.50" stroke="#059669" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="525.50" y1="459.50" x2="529.00" y2="459.50" stroke="#059669" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="518.00" y1="454.00" x2="518.00" y2="457.50" stroke="#059669" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="518.00" y1="472.50" x2="518.00" y2="476.00" stroke="#059669" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="507.00" y1="465.00" x2="510.50" y2="465.00" stroke="#059669" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="525.50" y1="465.00" x2="529.00" y2="465.00" stroke="#059669" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="523.50" y1="454.00" x2="523.50" y2="457.50" stroke="#059669" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="523.50" y1="472.50" x2="523.50" y2="476.00" stroke="#059669" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="507.00" y1="470.50" x2="510.50" y2="470.50" stroke="#059669" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="525.50" y1="470.50" x2="529.00" y2="470.50" stroke="#059669" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="510.0" y="457.0" width="16.0" height="16.0" rx="3.5" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+<rect x="512.8" y="459.8" width="10.4" height="10.4" rx="2.0" fill="#064E3B" stroke="#34D399" stroke-width="1.0"/>
+<polygon points="518.00,461.30 521.20,468.60 519.40,468.60 518.00,464.10 516.60,468.60 514.80,468.60" fill="#ECFDF5" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<line x1="516.30" y1="466.80" x2="519.70" y2="466.80" stroke="#34D399" stroke-width="1.3" stroke-linecap="round"/>
+<text x="539.0" y="471.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="15" font-weight="700" fill="#047857" text-anchor="start">Auron Agent Runtime — Orchestration, Specialists, Own KB Pipeline &amp; Governed Connectors</text>
+<rect x="508" y="478" width="274" height="100" rx="10.0" fill="#ECFDF5" stroke="#059669" stroke-width="2.0"/>
+<line x1="523.96" y1="485.92" x2="523.96" y2="489.12" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="523.96" y1="502.88" x2="523.96" y2="506.08" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="518.92" y1="490.96" x2="522.12" y2="490.96" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="535.88" y1="490.96" x2="539.08" y2="490.96" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="529.00" y1="485.92" x2="529.00" y2="489.12" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="529.00" y1="502.88" x2="529.00" y2="506.08" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="518.92" y1="496.00" x2="522.12" y2="496.00" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="535.88" y1="496.00" x2="539.08" y2="496.00" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="534.04" y1="485.92" x2="534.04" y2="489.12" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="534.04" y1="502.88" x2="534.04" y2="506.08" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="518.92" y1="501.04" x2="522.12" y2="501.04" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="535.88" y1="501.04" x2="539.08" y2="501.04" stroke="#059669" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<rect x="521.6666666666666" y="488.6666666666667" width="14.666666666666666" height="14.666666666666666" rx="3.208333333333333" fill="#0F172A" stroke="#10B981" stroke-width="1.4666666666666668"/>
+<rect x="524.2333333333333" y="491.23333333333335" width="9.533333333333333" height="9.533333333333333" rx="1.8333333333333333" fill="#064E3B" stroke="#34D399" stroke-width="0.9166666666666666"/>
+<polygon points="529.00,492.61 531.93,499.30 530.28,499.30 529.00,495.18 527.72,499.30 526.07,499.30" fill="#ECFDF5" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<line x1="527.44" y1="497.65" x2="530.56" y2="497.65" stroke="#34D399" stroke-width="1.1916666666666667" stroke-linecap="round"/>
+<rect x="707.0" y="485" width="65.0" height="19.0" rx="9.5" fill="#DCFCE7" stroke="#DCFCE7" stroke-width="0.5"/>
+<text x="715.0" y="497.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#166534" text-anchor="start">CURRENT</text>
+<text x="549.0" y="501.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#047857" text-anchor="start">Agent Harness</text>
+<text x="518" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Planner</text>
+<text x="559.5" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">·</text>
+<text x="566.0" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">DagExecutor</text>
+<text x="633.0" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">(resume)</text>
+<text x="518" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">OrchestratorChat</text>
+<text x="605.5" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">SSE</text>
+<text x="630.5" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">·</text>
+<text x="637.0" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Checkpoints</text>
+<rect x="796" y="478" width="292" height="100" rx="10.0" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.0"/>
+<rect x="806" y="485" width="22" height="22" rx="6.0" fill="#336791" stroke="#1E3A8A" stroke-width="1.2"/>
+<rect x="810.5833333333334" y="490.5" width="12.833333333333332" height="11.0" rx="3.208333333333333" fill="#FFFFFF" stroke="none" stroke-width="2.0"/>
+<line x1="811.04" y1="493.71" x2="822.96" y2="493.71" stroke="#336791" stroke-width="1.2833333333333332" stroke-linecap="round"/>
+<line x1="811.04" y1="497.38" x2="822.96" y2="497.38" stroke="#336791" stroke-width="1.2833333333333332" stroke-linecap="round"/>
+<text x="817.0" y="501.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="6.6" font-weight="700" fill="#1E3A8A" text-anchor="middle">PG</text>
+<rect x="1013.0" y="485" width="65.0" height="19.0" rx="9.5" fill="#DCFCE7" stroke="#DCFCE7" stroke-width="0.5"/>
+<text x="1021.0" y="497.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#166534" text-anchor="start">CURRENT</text>
+<text x="837.0" y="501.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#1D4ED8" text-anchor="start">Own KB Creation &amp; RAG</text>
+<text x="806" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Extract</text>
+<text x="843.0" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">-&gt;</text>
+<text x="856.0" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Chunk</text>
+<text x="891.0" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">(500c)</text>
+<text x="925.0" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">-&gt;</text>
+<text x="938.0" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">BM25</text>
+<text x="969.5" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">+</text>
+<text x="979.0" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Cosine</text>
+<text x="806" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Attached</text>
+<text x="853.0" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">per</text>
+<text x="872.0" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">project</text>
+<text x="908.0" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="918.5" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">vertical</text>
+<text x="956.5" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">agent</text>
+<rect x="1102" y="478" width="322" height="100" rx="10.0" fill="#ECFDF5" stroke="#059669" stroke-width="2.0"/>
+<circle cx="1123.0" cy="496.0" r="10.266666666666666" fill="#059669" stroke="#047857" stroke-width="1.2"/>
+<polygon points="1124.28,489.77 1118.78,496.73 1122.82,496.73 1121.53,502.23 1127.40,495.27 1123.28,495.27" fill="#FFFFFF" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<rect x="1349.0" y="485" width="65.0" height="19.0" rx="9.5" fill="#DCFCE7" stroke="#DCFCE7" stroke-width="0.5"/>
+<text x="1357.0" y="497.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#166534" text-anchor="start">CURRENT</text>
+<text x="1143.0" y="501.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#047857" text-anchor="start">Vertical Agents &amp; Specialists</text>
+<text x="1112" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">AgentRegistry</text>
+<text x="1184.5" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">(Bid</text>
+<text x="1207.0" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Auditor,</text>
+<text x="1248.0" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">DAG</text>
+<text x="1275.0" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Orch)</text>
+<text x="1112" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Track</text>
+<text x="1142.0" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">2</text>
+<text x="1151.0" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Vision/Whisper</text>
+<text x="1227.5" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">·</text>
+<text x="1234.0" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Track</text>
+<text x="1264.0" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">3</text>
+<text x="1273.0" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Auditor/PDF</text>
+<rect x="1438" y="478" width="262" height="100" rx="10.0" fill="#FFFBEB" stroke="#D97706" stroke-width="2.0"/>
+<rect x="1448" y="485" width="22" height="22" rx="5.5" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.2"/>
+<polygon points="1459.00,488.85 1465.60,492.52 1459.00,496.18 1452.40,492.52" fill="#FBBF24" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="1452.40,492.52 1459.00,496.18 1459.00,503.33 1452.40,499.67" fill="#D97706" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="1459.00,496.18 1465.60,492.52 1465.60,499.67 1459.00,503.33" fill="#B45309" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<rect x="1625.0" y="485" width="65.0" height="19.0" rx="9.5" fill="#DCFCE7" stroke="#DCFCE7" stroke-width="0.5"/>
+<text x="1633.0" y="497.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#166534" text-anchor="start">CURRENT</text>
+<text x="1479.0" y="501.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#B45309" text-anchor="start">Sandbox Runner</text>
+<text x="1448" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">OpenSandbox</text>
+<text x="1521.5" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">client</text>
+<text x="1550.0" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">+</text>
+<text x="1559.5" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">isolated</text>
+<text x="1448" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Python</text>
+<text x="1485.0" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">subprocess</text>
+<text x="1544.5" y="543.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">fallback</text>
+<rect x="508" y="594" width="380" height="96" rx="10.0" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.0" stroke-dasharray="8,5"/>
+<rect x="518" y="601" width="22" height="22" rx="5.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
+<rect x="521.4833333333333" y="604.4833333333333" width="6.783333333333333" height="6.783333333333333" rx="0.8" fill="#F25022" stroke="none" stroke-width="2.0"/>
+<rect x="529.55" y="604.4833333333333" width="6.783333333333333" height="6.783333333333333" rx="0.8" fill="#7FBA00" stroke="none" stroke-width="2.0"/>
+<rect x="521.4833333333333" y="612.55" width="6.783333333333333" height="6.783333333333333" rx="0.8" fill="#00A4EF" stroke="none" stroke-width="2.0"/>
+<rect x="529.55" y="612.55" width="6.783333333333333" height="6.783333333333333" rx="0.8" fill="#FFB900" stroke="none" stroke-width="2.0"/>
+<rect x="821.5" y="601" width="56.5" height="19.0" rx="9.5" fill="#EDE9FE" stroke="#EDE9FE" stroke-width="0.5"/>
+<text x="829.5" y="613.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#5B21B6" text-anchor="start">FUTURE</text>
+<text x="549.0" y="617.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#0F766E" text-anchor="start">Delegated Workplace Adapters</text>
+<text x="518" y="641.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">User-scoped</text>
+<text x="583.5" y="641.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">OAuth2</text>
+<text x="624.0" y="641.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">pass-through</text>
+<text x="691.0" y="641.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">(UI</text>
+<text x="708.5" y="641.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">only)</text>
+<text x="518" y="659.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Live</text>
+<text x="541.0" y="659.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">MS</text>
+<text x="560.5" y="659.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Graph</text>
+<text x="594.0" y="659.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="604.5" y="659.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Google</text>
+<text x="643.0" y="659.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Workspace</text>
+<text x="701.0" y="659.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">tools</text>
+<rect x="932" y="594" width="768" height="96" rx="10.0" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2.0" stroke-dasharray="8,5"/>
+<rect x="942" y="601" width="22" height="22" rx="5.5" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.2"/>
+<line x1="947.96" y1="607.88" x2="958.04" y2="612.00" stroke="#6D28D9" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<line x1="947.96" y1="616.12" x2="958.04" y2="612.00" stroke="#6D28D9" stroke-width="1.8333333333333333" stroke-linecap="round"/>
+<circle cx="947.9583333333334" cy="607.875" r="2.5666666666666664" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.0"/>
+<circle cx="947.9583333333334" cy="616.125" r="2.5666666666666664" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.0"/>
+<circle cx="958.0416666666666" cy="612.0" r="2.9333333333333336" fill="#4F46E5" stroke="#FFFFFF" stroke-width="1.0"/>
+<rect x="1633.5" y="601" width="56.5" height="19.0" rx="9.5" fill="#EDE9FE" stroke="#EDE9FE" stroke-width="0.5"/>
+<text x="1641.5" y="613.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#5B21B6" text-anchor="start">FUTURE</text>
+<text x="973.0" y="617.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#6D28D9" text-anchor="start">Unified MCP / Data Connector Gateway</text>
+<text x="942" y="641.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Governed</text>
+<text x="993.5" y="641.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">live</text>
+<text x="1013.0" y="641.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">read-only</text>
+<text x="1062.0" y="641.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">SQL</text>
+<text x="1087.0" y="641.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="1097.5" y="641.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">NL2SQL</text>
+<text x="1142.5" y="641.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">adapters</text>
+<text x="1188.5" y="641.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">across</text>
+<text x="1224.0" y="641.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">analytical</text>
+<text x="1273.0" y="641.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">warehouses</text>
+<text x="942" y="659.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Schema</text>
+<text x="985.5" y="659.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">discovery</text>
+<text x="1035.0" y="659.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">·</text>
+<text x="1041.5" y="659.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Read-only</text>
+<text x="1094.5" y="659.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">service</text>
+<text x="1132.5" y="659.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">principals</text>
+<text x="1182.0" y="659.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">/</text>
+<text x="1188.5" y="659.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">RBAC</text>
+<text x="1222.0" y="659.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">·</text>
+<text x="1228.5" y="659.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Short-lived</text>
+<text x="1284.0" y="659.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">query</text>
+<text x="1314.5" y="659.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">cache</text>
+<rect x="1736" y="442" width="328" height="264" rx="10.0" fill="#ECFDF5" stroke="#059669" stroke-width="2.0"/>
+<text x="1748.0" y="468" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="14" font-weight="700" fill="#047857" text-anchor="start">Core Architectural Principles</text>
+<text x="1748" y="492" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="1755.5" y="492" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Deterministic</text>
+<text x="1835.0" y="492" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Math</text>
+<text x="1866.5" y="492" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Boundary:</text>
+<text x="1930.0" y="492" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">All</text>
+<text x="1947.5" y="492" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">currency,</text>
+<text x="1999.5" y="492" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">unit</text>
+<text x="2022.5" y="492" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="1748" y="508.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">GST</text>
+<text x="1776.5" y="508.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">leveling</text>
+<text x="1820.5" y="508.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">runs</text>
+<text x="1847.5" y="508.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">in</text>
+<text x="1860.5" y="508.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Rust</text>
+<text x="1889.0" y="508.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">(rust_decimal)</text>
+<text x="1968.5" y="508.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">+</text>
+<text x="1748" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">OpenSandbox,</text>
+<text x="1831.5" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">never</text>
+<text x="1865.5" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">raw</text>
+<text x="1888.5" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">LLM</text>
+<text x="1915.5" y="525.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">math.</text>
+<text x="1748" y="543.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="1755.5" y="543.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Crash-Resilient</text>
+<text x="1847.0" y="543.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">DAG:</text>
+<text x="1881.0" y="543.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Every</text>
+<text x="1915.0" y="543.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">decompose,</text>
+<text x="1984.0" y="543.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">branch,</text>
+<text x="1748" y="560.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">chain</text>
+<text x="1780.0" y="560.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="1791.5" y="560.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">merge</text>
+<text x="1829.0" y="560.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">node</text>
+<text x="1859.0" y="560.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">is</text>
+<text x="1871.0" y="560.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">checkpointed</text>
+<text x="1945.0" y="560.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">by</text>
+<text x="1961.0" y="560.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">idempotency</text>
+<text x="2032.5" y="560.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">key</text>
+<text x="1748" y="576.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">for</text>
+<text x="1766.0" y="576.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">instant</text>
+<text x="1805.0" y="576.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">resume.</text>
+<text x="1748" y="595.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="1755.5" y="595.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Zero</text>
+<text x="1785.0" y="595.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Warehouse</text>
+<text x="1852.5" y="595.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">ETL</text>
+<text x="1878.5" y="595.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Bloat:</text>
+<text x="1916.0" y="595.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Warehouses</text>
+<text x="1986.5" y="595.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">stay</text>
+<text x="2012.0" y="595.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">in</text>
+<text x="1748" y="611.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">place</text>
+<text x="1780.0" y="611.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">and</text>
+<text x="1803.5" y="611.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">are</text>
+<text x="1824.5" y="611.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">queried</text>
+<text x="1868.0" y="611.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">live</text>
+<text x="1889.5" y="611.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">via</text>
+<text x="1908.5" y="611.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">governed</text>
+<text x="1962.0" y="611.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">MCP</text>
+<text x="1992.0" y="611.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">SQL</text>
+<text x="1748" y="628.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">adapters.</text>
+<text x="1748" y="646.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="1755.5" y="646.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Postgres-First</text>
+<text x="1840.5" y="646.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Simplicity:</text>
+<text x="1904.5" y="646.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Transactional</text>
+<text x="1979.5" y="646.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">state,</text>
+<text x="2012.5" y="646.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">DAG</text>
+<text x="1748" y="663.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">memory</text>
+<text x="1795.0" y="663.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="1806.5" y="663.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">system-owned</text>
+<text x="1887.5" y="663.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">KB</text>
+<text x="1907.0" y="663.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">all</text>
+<text x="1922.5" y="663.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">share</text>
+<text x="1956.0" y="663.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">PostgreSQL</text>
+<text x="2025.0" y="663.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">16.</text>
+<rect x="492" y="742" width="1572" height="292" rx="12" fill="#F1F5F9" stroke="#64748B" stroke-width="2.0" stroke-dasharray="8,5"/>
+<text x="506.0" y="771.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="15" font-weight="700" fill="#334155" text-anchor="start">Data, Persistence &amp; Platform State Layer</text>
+<rect x="508" y="778" width="878" height="242" rx="10" fill="#FFF1F2" stroke="#E11D48" stroke-width="2.0"/>
+<rect x="522.0" y="789.0" width="24" height="24" rx="6.0" fill="#336791" stroke="#1E3A8A" stroke-width="1.2"/>
+<rect x="527.0" y="795.0" width="14.0" height="12.0" rx="3.5" fill="#FFFFFF" stroke="none" stroke-width="2.0"/>
+<line x1="527.50" y1="798.50" x2="540.50" y2="798.50" stroke="#336791" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="527.50" y1="802.50" x2="540.50" y2="802.50" stroke="#336791" stroke-width="1.4" stroke-linecap="round"/>
+<text x="534.0" y="807.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="7.2" font-weight="700" fill="#1E3A8A" text-anchor="middle">PG</text>
+<rect x="1262.0" y="789.0" width="110.0" height="19.0" rx="9.5" fill="#DCFCE7" stroke="#DCFCE7" stroke-width="0.5"/>
+<text x="1270.0" y="801.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#166534" text-anchor="start">CURRENT + SCALE</text>
+<text x="555.0" y="807.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="15" font-weight="700" fill="#BE123C" text-anchor="start">PostgreSQL 16 (:5432) — Primary System of Record &amp; KB Store</text>
+<rect x="522" y="818" width="278" height="188" rx="10.0" fill="#FFFFFF" stroke="#E11D48" stroke-width="2.0"/>
+<text x="532.0" y="841" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#BE123C" text-anchor="start">Own KB Data &amp; Search</text>
+<text x="532" y="864" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="700" fill="#334155" text-anchor="start">Current</text>
+<text x="575.0" y="864" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="700" fill="#334155" text-anchor="start">(auron_knowledge_bases):</text>
+<text x="532" y="882" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="539.0" y="882" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">JSONB</text>
+<text x="578.5" y="882" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">KB</text>
+<text x="596.0" y="882" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">docs,</text>
+<text x="625.5" y="882" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">chunks</text>
+<text x="663.5" y="882" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="674.0" y="882" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">embeddings</text>
+<text x="532" y="900" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="539.0" y="900" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">In-app</text>
+<text x="573.0" y="900" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">BM25</text>
+<text x="604.5" y="900" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">+</text>
+<text x="614.0" y="900" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">cosine</text>
+<text x="649.0" y="900" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">retrieval</text>
+<text x="532" y="918" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="700" fill="#334155" text-anchor="start">Scale</text>
+<text x="563.5" y="918" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="700" fill="#334155" text-anchor="start">Path</text>
+<text x="590.5" y="918" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="700" fill="#334155" text-anchor="start">(Same</text>
+<text x="626.5" y="918" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="700" fill="#334155" text-anchor="start">Postgres):</text>
+<text x="532" y="936" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="539.0" y="936" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Normalized</text>
+<text x="597.5" y="936" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">kb_chunks</text>
+<text x="653.0" y="936" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">table</text>
+<text x="532" y="954" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="539.0" y="954" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">pgvector</text>
+<text x="584.5" y="954" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">(HNSW)</text>
+<text x="628.5" y="954" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">+</text>
+<text x="638.0" y="954" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">GIN</text>
+<text x="660.5" y="954" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">tsvector</text>
+<text x="702.5" y="954" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">FTS</text>
+<rect x="812" y="818" width="276" height="188" rx="10.0" fill="#FFFFFF" stroke="#E11D48" stroke-width="2.0"/>
+<text x="822.0" y="841" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#BE123C" text-anchor="start">Backend JSONB State</text>
+<text x="822" y="864" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="829.0" y="864" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">amber_checkpoints</text>
+<text x="927.5" y="864" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">(workspaces</text>
+<text x="992.0" y="864" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="822" y="882" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Plan</text>
+<text x="847.0" y="882" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">DAG</text>
+<text x="874.0" y="882" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">recovery</text>
+<text x="919.0" y="882" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">snapshots)</text>
+<text x="822" y="900" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="829.0" y="900" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">auron_vertical_agents</text>
+<text x="940.0" y="900" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">(custom</text>
+<text x="982.0" y="900" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="822" y="918" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">starter</text>
+<text x="856.5" y="918" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">agent</text>
+<text x="887.0" y="918" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">definitions)</text>
+<text x="822" y="936" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="829.0" y="936" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Local</text>
+<text x="858.5" y="936" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">.amber_checkpoints/*.json</text>
+<text x="822" y="954" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">resilient</text>
+<text x="863.0" y="954" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">fallback</text>
+<text x="903.5" y="954" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">for</text>
+<text x="919.5" y="954" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">offline</text>
+<text x="951.5" y="954" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">dev</text>
+<rect x="1100" y="818" width="272" height="188" rx="10.0" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2.0"/>
+<text x="1110.0" y="841" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#3730A3" text-anchor="start">auron-core Relational Tables</text>
+<text x="1110" y="864" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="1117.0" y="864" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">workspaces</text>
+<text x="1178.0" y="864" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="1188.5" y="864" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">plan_nodes</text>
+<text x="1248.5" y="864" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">(DAG)</text>
+<text x="1110" y="882" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="1117.0" y="882" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">site_constraints</text>
+<text x="1196.5" y="882" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="1207.0" y="882" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">vendor_memory</text>
+<text x="1110" y="900" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="1117.0" y="900" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">quote_revisions</text>
+<text x="1197.0" y="900" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="1207.5" y="900" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">clarifications</text>
+<text x="1110" y="918" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="1117.0" y="918" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Idempotency</text>
+<text x="1183.0" y="918" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">keys</text>
+<text x="1208.5" y="918" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="1219.0" y="918" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">audit</text>
+<text x="1246.0" y="918" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">trail</text>
+<text x="1110" y="936" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="1117.0" y="936" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Managed</text>
+<text x="1166.0" y="936" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">by</text>
+<text x="1180.5" y="936" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Rust</text>
+<text x="1206.0" y="936" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">deadpool_postgres</text>
+<rect x="1444" y="778" width="296" height="112" rx="10.0" fill="#FFFBEB" stroke="#D97706" stroke-width="2.0" stroke-dasharray="8,5"/>
+<rect x="1454" y="785" width="22" height="22" rx="5.0" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.0"/>
+<polygon points="1459.04,791.42 1470.96,791.42 1469.22,802.60 1460.78,802.60" fill="#D97706" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<line x1="1459.68" y1="795.27" x2="1470.32" y2="795.27" stroke="#FEF3C7" stroke-width="1.375" stroke-linecap="round"/>
+<rect x="1680.0" y="785" width="50.0" height="19.0" rx="9.5" fill="#EDE9FE" stroke="#EDE9FE" stroke-width="0.5"/>
+<text x="1688.0" y="797.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#5B21B6" text-anchor="start">SCALE</text>
+<text x="1485.0" y="801.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#B45309" text-anchor="start">Object / Blob Storage</text>
+<text x="1454" y="825.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Raw</text>
+<text x="1479.0" y="825.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">PDFs,</text>
+<text x="1512.5" y="825.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">site</text>
+<text x="1532.5" y="825.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">photos,</text>
+<text x="1571.5" y="825.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">voice</text>
+<text x="1600.0" y="825.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">logs</text>
+<text x="1454" y="843.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="1464.5" y="843.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">PDF</text>
+<text x="1489.5" y="843.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">reports</text>
+<text x="1526.5" y="843.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">(local</text>
+<text x="1556.0" y="843.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">volume</text>
+<text x="1594.5" y="843.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">today)</text>
+<rect x="1444" y="908" width="296" height="112" rx="10.0" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.0" stroke-dasharray="8,5"/>
+<rect x="1454" y="915" width="22" height="22" rx="5.0" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.0"/>
+<polygon points="1465.00,925.82 1472.15,929.67 1465.00,933.52 1457.85,929.67" fill="#B91C1C" stroke="#FFFFFF" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="1465.00,923.52 1472.15,927.38 1465.00,931.23 1457.85,927.38" fill="#DC2626" stroke="#FFFFFF" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="1465.00,921.23 1472.15,925.08 1465.00,928.93 1457.85,925.08" fill="#EF4444" stroke="#FFFFFF" stroke-width="0.7" stroke-linejoin="round"/>
+<rect x="1680.0" y="915" width="50.0" height="19.0" rx="9.5" fill="#EDE9FE" stroke="#EDE9FE" stroke-width="0.5"/>
+<text x="1688.0" y="927.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#5B21B6" text-anchor="start">SCALE</text>
+<text x="1485.0" y="931.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#0F766E" text-anchor="start">Distributed Cache (Redis)</text>
+<text x="1454" y="955.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">SSE</text>
+<text x="1479.0" y="955.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">pub/sub</text>
+<text x="1521.0" y="955.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">fanout,</text>
+<text x="1557.5" y="955.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">rate</text>
+<text x="1579.5" y="955.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">limits</text>
+<text x="1607.5" y="955.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="1454" y="973.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">short-lived</text>
+<text x="1507.5" y="973.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">warehouse</text>
+<text x="1564.5" y="973.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">SQL</text>
+<text x="1589.5" y="973.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">cache</text>
+<rect x="1756" y="778" width="292" height="242" rx="10.0" fill="#FFFFFF" stroke="#64748B" stroke-width="2.0" stroke-dasharray="8,5"/>
+<text x="1768.0" y="803.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#334155" text-anchor="start">KB &amp; Storage Scale Notes</text>
+<text x="1768" y="827.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="1775.5" y="827.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">No</text>
+<text x="1795.0" y="827.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Separate</text>
+<text x="1849.0" y="827.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Vector</text>
+<text x="1890.0" y="827.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">DB:</text>
+<text x="1915.0" y="827.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Keeping</text>
+<text x="1962.5" y="827.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">vectors</text>
+<text x="1768" y="843.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">(pgvector)</text>
+<text x="1825.5" y="843.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">+</text>
+<text x="1836.0" y="843.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">FTS</text>
+<text x="1862.0" y="843.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">+</text>
+<text x="1872.5" y="843.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">relational</text>
+<text x="1924.5" y="843.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">state</text>
+<text x="1954.0" y="843.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">in</text>
+<text x="1967.0" y="843.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">PostgreSQL</text>
+<text x="1768" y="860.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">avoids</text>
+<text x="1806.0" y="860.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">dual-write</text>
+<text x="1861.5" y="860.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">drift.</text>
+<text x="1768" y="878.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="1775.5" y="878.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Binary</text>
+<text x="1816.5" y="878.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Offload:</text>
+<text x="1866.0" y="878.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Large</text>
+<text x="1900.0" y="878.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">site</text>
+<text x="1922.0" y="878.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">videos,</text>
+<text x="1963.5" y="878.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">photos</text>
+<text x="2003.0" y="878.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="2014.5" y="878.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">raw</text>
+<text x="1768" y="895.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">PDFs</text>
+<text x="1801.5" y="895.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">move</text>
+<text x="1834.5" y="895.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">to</text>
+<text x="1848.0" y="895.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Object</text>
+<text x="1886.5" y="895.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Storage</text>
+<text x="1932.0" y="895.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">while</text>
+<text x="1963.0" y="895.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Postgres</text>
+<text x="1768" y="911.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">holds</text>
+<text x="1800.0" y="911.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">metadata</text>
+<text x="1853.5" y="911.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="1865.0" y="911.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">chunks.</text>
+<text x="1768" y="930.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="1775.5" y="930.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Project</text>
+<text x="1819.5" y="930.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Isolation:</text>
+<text x="1876.5" y="930.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Every</text>
+<text x="1910.5" y="930.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">KB</text>
+<text x="1930.0" y="930.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="1941.5" y="930.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">chunk</text>
+<text x="1977.0" y="930.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">query</text>
+<text x="1768" y="946.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">filters</text>
+<text x="1800.0" y="946.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">by</text>
+<text x="1816.0" y="946.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">workspace</text>
+<text x="1877.0" y="946.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">/</text>
+<text x="1884.0" y="946.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">agent</text>
+<text x="1917.5" y="946.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">KB</text>
+<text x="1937.0" y="946.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">bindings.</text>
+<rect x="36" y="1108" width="2048" height="366" rx="14" fill="#FEFCE8" stroke="#CA8A04" stroke-width="2.0"/>
+<text x="50.0" y="1137.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="15" font-weight="700" fill="#A16207" text-anchor="start">External Platforms, AI Gateways &amp; Enterprise Data Sources</text>
+<rect x="56" y="1146" width="566" height="308" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.0" stroke-dasharray="8,5"/>
+<rect x="551.5" y="1157.0" width="56.5" height="19.0" rx="9.5" fill="#EDE9FE" stroke="#EDE9FE" stroke-width="0.5"/>
+<text x="559.5" y="1169.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#5B21B6" text-anchor="start">FUTURE</text>
+<text x="70.0" y="1175.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="15" font-weight="700" fill="#0F766E" text-anchor="start">Workplace Suites (Live Delegated OAuth2 — UI Only)</text>
+<rect x="72" y="1188" width="260" height="248" rx="10.0" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.0" stroke-dasharray="8,5"/>
+<rect x="84" y="1197" width="26" height="26" rx="5.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
+<rect x="88.11666666666666" y="1201.1166666666666" width="8.016666666666666" height="8.016666666666666" rx="0.8" fill="#F25022" stroke="none" stroke-width="2.0"/>
+<rect x="97.64999999999999" y="1201.1166666666666" width="8.016666666666666" height="8.016666666666666" rx="0.8" fill="#7FBA00" stroke="none" stroke-width="2.0"/>
+<rect x="88.11666666666666" y="1210.6499999999999" width="8.016666666666666" height="8.016666666666666" rx="0.8" fill="#00A4EF" stroke="none" stroke-width="2.0"/>
+<rect x="97.64999999999999" y="1210.6499999999999" width="8.016666666666666" height="8.016666666666666" rx="0.8" fill="#FFB900" stroke="none" stroke-width="2.0"/>
+<text x="119.0" y="1213.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#0F766E" text-anchor="start">Microsoft 365 (MS Graph)</text>
+<text x="84" y="1237.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="91.5" y="1237.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">SharePoint</text>
+<text x="154.5" y="1237.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="166.0" y="1237.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">OneDrive</text>
+<text x="220.0" y="1237.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">files</text>
+<text x="84" y="1255.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="91.5" y="1255.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Outlook</text>
+<text x="136.5" y="1255.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Email</text>
+<text x="170.0" y="1255.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="181.5" y="1255.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Calendar</text>
+<text x="84" y="1274.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="91.5" y="1274.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Microsoft</text>
+<text x="144.0" y="1274.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Teams</text>
+<text x="183.0" y="1274.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="194.5" y="1274.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Planner</text>
+<text x="84" y="1297.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Access:</text>
+<text x="133.5" y="1297.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Entra</text>
+<text x="165.5" y="1297.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">ID</text>
+<text x="181.0" y="1297.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">delegated</text>
+<text x="237.0" y="1297.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">OAuth2</text>
+<text x="84" y="1316.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Policy:</text>
+<text x="127.0" y="1316.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Runtime</text>
+<text x="175.0" y="1316.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">query</text>
+<text x="208.5" y="1316.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">only</text>
+<text x="234.0" y="1316.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">(no</text>
+<text x="255.0" y="1316.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">KB</text>
+<text x="274.5" y="1316.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">copy)</text>
+<rect x="346" y="1188" width="260" height="248" rx="10.0" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.0" stroke-dasharray="8,5"/>
+<rect x="358" y="1197" width="26" height="26" rx="5.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
+<polygon points="363.55,1204.78 364.14,1204.02 364.82,1203.32 365.57,1202.70 366.37,1202.16 367.23,1201.72 368.14,1201.36 369.07,1201.11 370.03,1200.95 371.00,1200.90 371.97,1200.95 372.93,1201.11 373.86,1201.36 374.77,1201.72 375.63,1202.16 376.43,1202.70 377.18,1203.32 377.86,1204.02 378.45,1204.78 375.35,1206.96 375.00,1206.51 374.61,1206.10 374.17,1205.74 373.70,1205.43 373.20,1205.17 372.67,1204.96 372.12,1204.81 371.57,1204.72 371.00,1204.69 370.43,1204.72 369.88,1204.81 369.33,1204.96 368.80,1205.17 368.30,1205.43 367.83,1205.74 367.39,1206.10 367.00,1206.51 366.65,1206.96" fill="#EA4335" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="363.55,1215.22 363.20,1214.68 362.88,1214.12 362.61,1213.53 362.38,1212.93 362.20,1212.31 362.06,1211.68 361.96,1211.05 361.91,1210.41 361.90,1209.76 361.94,1209.12 362.03,1208.48 362.16,1207.85 362.33,1207.23 362.55,1206.62 362.81,1206.03 363.11,1205.47 363.45,1204.92 363.83,1204.40 366.82,1206.73 366.60,1207.04 366.40,1207.35 366.22,1207.69 366.07,1208.03 365.94,1208.38 365.84,1208.75 365.77,1209.11 365.72,1209.49 365.69,1209.86 365.70,1210.24 365.73,1210.61 365.78,1210.98 365.87,1211.35 365.97,1211.71 366.11,1212.06 366.27,1212.40 366.45,1212.73 366.65,1213.04" fill="#FBBC05" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="377.97,1215.85 377.32,1216.55 376.60,1217.17 375.82,1217.72 374.99,1218.18 374.11,1218.55 373.20,1218.83 372.27,1219.01 371.32,1219.09 370.37,1219.08 369.42,1218.96 368.49,1218.75 367.59,1218.44 366.73,1218.03 365.91,1217.54 365.15,1216.97 364.45,1216.32 363.83,1215.60 363.28,1214.82 366.50,1212.81 366.82,1213.27 367.18,1213.69 367.59,1214.07 368.03,1214.40 368.51,1214.69 369.01,1214.92 369.54,1215.10 370.08,1215.23 370.63,1215.30 371.19,1215.31 371.74,1215.26 372.28,1215.15 372.82,1214.99 373.33,1214.77 373.81,1214.50 374.27,1214.18 374.69,1213.82 375.07,1213.41" fill="#34A853" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="380.01,1208.73 380.06,1209.18 380.09,1209.63 380.10,1210.08 380.08,1210.53 380.05,1210.98 379.99,1211.42 379.91,1211.87 379.80,1212.30 379.68,1212.74 379.53,1213.16 379.37,1213.58 379.18,1213.99 378.97,1214.39 378.75,1214.78 378.50,1215.15 378.24,1215.52 377.95,1215.87 377.66,1216.21 374.88,1213.62 375.06,1213.42 375.22,1213.22 375.37,1213.01 375.52,1212.79 375.65,1212.56 375.77,1212.33 375.88,1212.09 375.98,1211.84 376.06,1211.60 376.14,1211.34 376.20,1211.09 376.24,1210.83 376.28,1210.57 376.30,1210.31 376.31,1210.05 376.30,1209.78 376.29,1209.52 376.26,1209.26" fill="#4285F4" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<rect x="370.675" y="1208.2666666666667" width="9.316666666666666" height="3.466666666666667" rx="0.6" fill="#4285F4" stroke="none" stroke-width="2.0"/>
+<text x="393.0" y="1213.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#0F766E" text-anchor="start">Google Workspace APIs</text>
+<text x="358" y="1237.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="365.5" y="1237.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Google</text>
+<text x="407.5" y="1237.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Drive,</text>
+<text x="442.5" y="1237.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Docs</text>
+<text x="473.5" y="1237.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="485.0" y="1237.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Sheets</text>
+<text x="358" y="1255.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="365.5" y="1255.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Gmail</text>
+<text x="400.5" y="1255.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="412.0" y="1255.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Google</text>
+<text x="454.0" y="1255.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Calendar</text>
+<text x="358" y="1274.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="365.5" y="1274.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Workspace</text>
+<text x="429.0" y="1274.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">files</text>
+<text x="454.0" y="1274.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="465.5" y="1274.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">threads</text>
+<text x="358" y="1297.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Access:</text>
+<text x="407.5" y="1297.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Google</text>
+<text x="449.5" y="1297.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">OAuth2</text>
+<text x="493.5" y="1297.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">delegated</text>
+<text x="358" y="1316.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#334155" text-anchor="start">Policy:</text>
+<text x="401.0" y="1316.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">Runtime</text>
+<text x="449.0" y="1316.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">query</text>
+<text x="482.5" y="1316.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">only</text>
+<text x="508.0" y="1316.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">(no</text>
+<text x="529.0" y="1316.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">KB</text>
+<text x="548.5" y="1316.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">copy)</text>
+<rect x="640" y="1146" width="386" height="308" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="2.0"/>
+<rect x="947.0" y="1157.0" width="65.0" height="19.0" rx="9.5" fill="#DCFCE7" stroke="#DCFCE7" stroke-width="0.5"/>
+<text x="955.0" y="1169.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#166534" text-anchor="start">CURRENT</text>
+<text x="654.0" y="1175.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="15" font-weight="700" fill="#B45309" text-anchor="start">AI &amp; Execution Providers</text>
+<rect x="656" y="1188" width="172" height="248" rx="10.0" fill="#FFFBEB" stroke="#D97706" stroke-width="2.0"/>
+<rect x="666" y="1195" width="24" height="24" rx="5.5" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.2"/>
+<circle cx="674.4" cy="1207.0" r="4.2" fill="#D97706" stroke="#78350F" stroke-width="1.0"/>
+<circle cx="674.4" cy="1207.0" r="1.7" fill="#FEF3C7" stroke="none" stroke-width="1.5"/>
+<line x1="678.50" y1="1207.00" x2="686.00" y2="1207.00" stroke="#92400E" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="682.60" y1="1207.00" x2="682.60" y2="1210.60" stroke="#92400E" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="685.40" y1="1207.00" x2="685.40" y2="1209.80" stroke="#92400E" stroke-width="2.0" stroke-linecap="round"/>
+<text x="699.0" y="1210.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12.5" font-weight="700" fill="#B45309" text-anchor="start">Portkey LLM</text>
+<text x="699.0" y="1227.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12.5" font-weight="700" fill="#B45309" text-anchor="start">Gateway</text>
+<text x="666" y="1249.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="673.0" y="1249.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Chat</text>
+<text x="699.0" y="1249.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">completions</text>
+<text x="666" y="1267.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="673.0" y="1267.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">OpenAI</text>
+<text x="713.5" y="1267.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Vision</text>
+<text x="666" y="1285.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">(site</text>
+<text x="690.0" y="1285.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">photos)</text>
+<text x="666" y="1303.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="673.0" y="1303.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Whisper</text>
+<text x="716.5" y="1303.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">(voice</text>
+<text x="749.0" y="1303.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">logs)</text>
+<text x="666" y="1321.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="673.0" y="1321.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Virtual</text>
+<text x="707.0" y="1321.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">keys</text>
+<text x="732.5" y="1321.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="666" y="1339.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">fallback</text>
+<text x="706.5" y="1339.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">routing</text>
+<rect x="840" y="1188" width="170" height="248" rx="10.0" fill="#FFFBEB" stroke="#D97706" stroke-width="2.0"/>
+<rect x="850" y="1195" width="24" height="24" rx="5.5" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.2"/>
+<polygon points="862.00,1199.20 869.20,1203.20 862.00,1207.20 854.80,1203.20" fill="#FBBF24" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="854.80,1203.20 862.00,1207.20 862.00,1215.00 854.80,1211.00" fill="#D97706" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="862.00,1207.20 869.20,1203.20 869.20,1211.00 862.00,1215.00" fill="#B45309" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="883.0" y="1210.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="12.5" font-weight="700" fill="#B45309" text-anchor="start">OpenSandbox</text>
+<text x="850" y="1233.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="857.0" y="1233.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Remote</text>
+<text x="898.5" y="1233.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">isolated</text>
+<text x="850" y="1251.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Python</text>
+<text x="887.0" y="1251.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">execution</text>
+<text x="850" y="1269.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="857.0" y="1269.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Deterministic</text>
+<text x="923.5" y="1269.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">bid</text>
+<text x="850" y="1287.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">&amp;</text>
+<text x="860.5" y="1287.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">constraint</text>
+<text x="911.0" y="1287.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">checks</text>
+<text x="850" y="1305.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">•</text>
+<text x="857.0" y="1305.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">OPENSANDBOX_</text>
+<text x="850" y="1323.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">ENDPOINT</text>
+<rect x="1044" y="1146" width="1020" height="308" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.0" stroke-dasharray="8,5"/>
+<rect x="1993.5" y="1157.0" width="56.5" height="19.0" rx="9.5" fill="#EDE9FE" stroke="#EDE9FE" stroke-width="0.5"/>
+<text x="2001.5" y="1169.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" fill="#5B21B6" text-anchor="start">FUTURE</text>
+<text x="1058.0" y="1175.0" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="15" font-weight="700" fill="#6D28D9" text-anchor="start">Enterprise Data Warehouses &amp; Lakehouses (Governed Live SQL / NL2SQL via Unified MCP Gateway)</text>
+<rect x="1060" y="1188" width="186" height="248" rx="10.0" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2.0" stroke-dasharray="8,5"/>
+<rect x="1070" y="1195" width="26" height="26" rx="5.0" fill="#FFF5F5" stroke="#FECACA" stroke-width="1.0"/>
+<polygon points="1083.00,1198.47 1091.67,1202.80 1083.00,1207.13 1074.33,1202.80" fill="#FF3621" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="1074.33,1206.48 1083.00,1210.71 1091.67,1206.48 1091.67,1209.08 1083.00,1213.20 1074.33,1209.08" fill="#E02916" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="1074.33,1211.47 1083.00,1215.69 1091.67,1211.47 1091.67,1214.07 1083.00,1218.18 1074.33,1214.07" fill="#B91C1C" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="1105.0" y="1211" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#6D28D9" text-anchor="start">Databricks</text>
+<text x="1070" y="1235" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">SQL</text>
+<text x="1095.0" y="1235" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Statement</text>
+<text x="1148.0" y="1235" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">API</text>
+<text x="1070" y="1253" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Databricks</text>
+<text x="1125.0" y="1253" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Genie</text>
+<text x="1070" y="1271" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Unity</text>
+<text x="1098.0" y="1271" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Catalog</text>
+<text x="1139.0" y="1271" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">RBAC</text>
+<text x="1070" y="1289" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Read-only</text>
+<text x="1123.0" y="1289" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">SP</text>
+<text x="1140.5" y="1289" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">/</text>
+<text x="1147.0" y="1289" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">OAuth</text>
+<text x="1070" y="1312" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="700" fill="#334155" text-anchor="start">Mode:</text>
+<text x="1105.5" y="1312" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Live</text>
+<text x="1128.5" y="1312" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">query</text>
+<text x="1070" y="1330" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">only</text>
+<text x="1093.0" y="1330" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">(no</text>
+<text x="1112.0" y="1330" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Postgres</text>
+<text x="1158.5" y="1330" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">ETL)</text>
+<rect x="1260" y="1188" width="186" height="248" rx="10.0" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2.0" stroke-dasharray="8,5"/>
+<rect x="1270" y="1195" width="26" height="26" rx="5.0" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.0"/>
+<line x1="1283.00" y1="1208.00" x2="1283.00" y2="1198.68" stroke="#29B5E8" stroke-width="2.058333333333333" stroke-linecap="round"/>
+<line x1="1283.00" y1="1202.26" x2="1281.16" y2="1199.84" stroke="#29B5E8" stroke-width="1.5166666666666664" stroke-linecap="round"/>
+<line x1="1283.00" y1="1202.26" x2="1284.84" y2="1199.84" stroke="#29B5E8" stroke-width="1.5166666666666664" stroke-linecap="round"/>
+<line x1="1283.00" y1="1208.00" x2="1291.07" y2="1203.34" stroke="#29B5E8" stroke-width="2.058333333333333" stroke-linecap="round"/>
+<line x1="1287.97" y1="1205.13" x2="1289.15" y2="1202.33" stroke="#29B5E8" stroke-width="1.5166666666666664" stroke-linecap="round"/>
+<line x1="1287.97" y1="1205.13" x2="1290.98" y2="1205.51" stroke="#29B5E8" stroke-width="1.5166666666666664" stroke-linecap="round"/>
+<line x1="1283.00" y1="1208.00" x2="1291.07" y2="1212.66" stroke="#29B5E8" stroke-width="2.058333333333333" stroke-linecap="round"/>
+<line x1="1287.97" y1="1210.87" x2="1290.98" y2="1210.49" stroke="#29B5E8" stroke-width="1.5166666666666664" stroke-linecap="round"/>
+<line x1="1287.97" y1="1210.87" x2="1289.15" y2="1213.67" stroke="#29B5E8" stroke-width="1.5166666666666664" stroke-linecap="round"/>
+<line x1="1283.00" y1="1208.00" x2="1283.00" y2="1217.32" stroke="#29B5E8" stroke-width="2.058333333333333" stroke-linecap="round"/>
+<line x1="1283.00" y1="1213.74" x2="1284.84" y2="1216.16" stroke="#29B5E8" stroke-width="1.5166666666666664" stroke-linecap="round"/>
+<line x1="1283.00" y1="1213.74" x2="1281.16" y2="1216.16" stroke="#29B5E8" stroke-width="1.5166666666666664" stroke-linecap="round"/>
+<line x1="1283.00" y1="1208.00" x2="1274.93" y2="1212.66" stroke="#29B5E8" stroke-width="2.058333333333333" stroke-linecap="round"/>
+<line x1="1278.03" y1="1210.87" x2="1276.85" y2="1213.67" stroke="#29B5E8" stroke-width="1.5166666666666664" stroke-linecap="round"/>
+<line x1="1278.03" y1="1210.87" x2="1275.02" y2="1210.49" stroke="#29B5E8" stroke-width="1.5166666666666664" stroke-linecap="round"/>
+<line x1="1283.00" y1="1208.00" x2="1274.93" y2="1203.34" stroke="#29B5E8" stroke-width="2.058333333333333" stroke-linecap="round"/>
+<line x1="1278.03" y1="1205.13" x2="1275.02" y2="1205.51" stroke="#29B5E8" stroke-width="1.5166666666666664" stroke-linecap="round"/>
+<line x1="1278.03" y1="1205.13" x2="1276.85" y2="1202.33" stroke="#29B5E8" stroke-width="1.5166666666666664" stroke-linecap="round"/>
+<circle cx="1283.0" cy="1208.0" r="2.3833333333333333" fill="#FFFFFF" stroke="#29B5E8" stroke-width="1.5166666666666664"/>
+<text x="1305.0" y="1211" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#6D28D9" text-anchor="start">Snowflake</text>
+<text x="1270" y="1235" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Snowflake</text>
+<text x="1324.0" y="1235" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">SQL</text>
+<text x="1349.0" y="1235" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">API</text>
+<text x="1270" y="1253" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Cortex</text>
+<text x="1305.5" y="1253" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Analyst</text>
+<text x="1270" y="1271" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Role-scoped</text>
+<text x="1335.0" y="1271" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">WH</text>
+<text x="1270" y="1289" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Read-only</text>
+<text x="1323.0" y="1289" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">key-pair</text>
+<text x="1270" y="1312" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="700" fill="#334155" text-anchor="start">Mode:</text>
+<text x="1305.5" y="1312" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Live</text>
+<text x="1328.5" y="1312" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">query</text>
+<text x="1270" y="1330" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">only</text>
+<text x="1293.0" y="1330" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">(no</text>
+<text x="1312.0" y="1330" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Postgres</text>
+<text x="1358.5" y="1330" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">ETL)</text>
+<rect x="1460" y="1188" width="186" height="248" rx="10.0" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2.0" stroke-dasharray="8,5"/>
+<rect x="1470" y="1195" width="26" height="26" rx="5.0" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.0"/>
+<polygon points="1474.88,1213.96 1482.46,1200.42 1491.12,1200.42 1483.54,1213.96" fill="#0F766E" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="1475.42,1216.45 1479.97,1205.29 1489.72,1205.29 1484.95,1216.45" fill="#10B981" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="1477.80,1210.71 1487.12,1210.71 1484.95,1216.45 1475.42,1216.45" fill="#34D399" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="1505.0" y="1211" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#6D28D9" text-anchor="start">Microsoft Fabric</text>
+<text x="1470" y="1235" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Fabric</text>
+<text x="1503.5" y="1235" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Warehouse</text>
+<text x="1470" y="1253" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">OneLake</text>
+<text x="1517.5" y="1253" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">SQL</text>
+<text x="1542.5" y="1253" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Endpoint</text>
+<text x="1470" y="1271" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Entra</text>
+<text x="1499.5" y="1271" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">/</text>
+<text x="1506.0" y="1271" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">SP</text>
+<text x="1523.5" y="1271" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">auth</text>
+<text x="1470" y="1289" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Governed</text>
+<text x="1521.5" y="1289" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">views</text>
+<text x="1470" y="1312" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="700" fill="#334155" text-anchor="start">Mode:</text>
+<text x="1505.5" y="1312" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Live</text>
+<text x="1528.5" y="1312" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">query</text>
+<text x="1470" y="1330" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">only</text>
+<text x="1493.0" y="1330" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">(no</text>
+<text x="1512.0" y="1330" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Postgres</text>
+<text x="1558.5" y="1330" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">ETL)</text>
+<rect x="1660" y="1188" width="186" height="248" rx="10.0" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2.0" stroke-dasharray="8,5"/>
+<rect x="1670" y="1195" width="26" height="26" rx="5.0" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1.0"/>
+<rect x="1673.6833333333334" y="1202.0416666666667" width="3.466666666666667" height="11.916666666666666" rx="1.2" fill="#FB7185" stroke="none" stroke-width="2.0"/>
+<rect x="1688.85" y="1202.0416666666667" width="3.466666666666667" height="11.916666666666666" rx="1.2" fill="#BE123C" stroke="none" stroke-width="2.0"/>
+<polygon points="1683.00,1199.33 1687.77,1203.02 1683.00,1206.70 1678.23,1203.02" fill="#F97316" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="1678.23,1203.02 1683.00,1206.70 1683.00,1216.45 1678.23,1212.98" fill="#E11D48" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="1683.00,1206.70 1687.77,1203.02 1687.77,1212.98 1683.00,1216.45" fill="#9F1239" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="1705.0" y="1211" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#6D28D9" text-anchor="start">Amazon Redshift</text>
+<text x="1670" y="1235" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Redshift</text>
+<text x="1713.5" y="1235" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Data</text>
+<text x="1739.5" y="1235" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">API</text>
+<text x="1670" y="1253" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Serverless</text>
+<text x="1725.0" y="1253" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">/</text>
+<text x="1731.5" y="1253" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">RA3</text>
+<text x="1670" y="1271" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">IAM</text>
+<text x="1692.5" y="1271" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">/</text>
+<text x="1699.0" y="1271" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Secret</text>
+<text x="1734.0" y="1271" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">auth</text>
+<text x="1670" y="1289" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Read-only</text>
+<text x="1723.0" y="1289" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">schemas</text>
+<text x="1670" y="1312" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="700" fill="#334155" text-anchor="start">Mode:</text>
+<text x="1705.5" y="1312" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Live</text>
+<text x="1728.5" y="1312" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">query</text>
+<text x="1670" y="1330" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">only</text>
+<text x="1693.0" y="1330" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">(no</text>
+<text x="1712.0" y="1330" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Postgres</text>
+<text x="1758.5" y="1330" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">ETL)</text>
+<rect x="1860" y="1188" width="186" height="248" rx="10.0" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2.0" stroke-dasharray="8,5"/>
+<rect x="1870" y="1195" width="26" height="26" rx="5.0" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.0"/>
+<polygon points="1893.40,1208.00 1888.20,1217.01 1877.80,1217.01 1872.60,1208.00 1877.80,1198.99 1888.20,1198.99" fill="#4285F4" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<circle cx="1881.7" cy="1206.9166666666667" r="4.9833333333333325" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.8416666666666666"/>
+<line x1="1885.38" y1="1210.38" x2="1889.07" y2="1214.07" stroke="#FFFFFF" stroke-width="2.3833333333333333" stroke-linecap="round"/>
+<line x1="1880.18" y1="1208.65" x2="1880.18" y2="1206.48" stroke="#93C5FD" stroke-width="1.4083333333333332" stroke-linecap="round"/>
+<line x1="1881.92" y1="1208.65" x2="1881.92" y2="1204.97" stroke="#FFFFFF" stroke-width="1.4083333333333332" stroke-linecap="round"/>
+<line x1="1883.65" y1="1208.65" x2="1883.65" y2="1207.35" stroke="#93C5FD" stroke-width="1.4083333333333332" stroke-linecap="round"/>
+<text x="1905.0" y="1211" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#6D28D9" text-anchor="start">Google BigQuery</text>
+<text x="1870" y="1235" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">BigQuery</text>
+<text x="1919.0" y="1235" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">SQL</text>
+<text x="1944.0" y="1235" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">API</text>
+<text x="1870" y="1253" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Storage</text>
+<text x="1911.5" y="1253" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Read</text>
+<text x="1941.0" y="1253" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">API</text>
+<text x="1870" y="1271" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Service</text>
+<text x="1909.5" y="1271" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Account</text>
+<text x="1870" y="1289" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Dataset-level</text>
+<text x="1937.0" y="1289" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">IAM</text>
+<text x="1870" y="1312" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="700" fill="#334155" text-anchor="start">Mode:</text>
+<text x="1905.5" y="1312" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Live</text>
+<text x="1928.5" y="1312" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">query</text>
+<text x="1870" y="1330" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">only</text>
+<text x="1893.0" y="1330" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">(no</text>
+<text x="1912.0" y="1330" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">Postgres</text>
+<text x="1958.5" y="1330" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="start">ETL)</text>
+<rect x="368" y="506" width="22" height="22" rx="5.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
+<polygon points="372.69,512.58 373.20,511.94 373.77,511.35 374.40,510.82 375.09,510.37 375.81,509.99 376.58,509.69 377.37,509.47 378.18,509.34 379.00,509.30 379.82,509.34 380.63,509.47 381.42,509.69 382.19,509.99 382.91,510.37 383.60,510.82 384.23,511.35 384.80,511.94 385.31,512.58 382.68,514.42 382.38,514.05 382.05,513.70 381.68,513.40 381.28,513.13 380.86,512.91 380.41,512.74 379.95,512.61 379.48,512.53 379.00,512.51 378.52,512.53 378.05,512.61 377.59,512.74 377.14,512.91 376.72,513.13 376.32,513.40 375.95,513.70 375.62,514.05 375.32,514.42" fill="#EA4335" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="372.69,521.42 372.40,520.96 372.13,520.48 371.90,519.99 371.71,519.48 371.55,518.96 371.43,518.43 371.35,517.89 371.31,517.34 371.30,516.80 371.34,516.25 371.41,515.71 371.52,515.18 371.67,514.66 371.85,514.14 372.07,513.64 372.32,513.16 372.61,512.70 372.93,512.26 375.46,514.23 375.27,514.49 375.11,514.76 374.96,515.04 374.83,515.33 374.72,515.63 374.64,515.94 374.57,516.25 374.53,516.57 374.51,516.88 374.51,517.20 374.54,517.52 374.59,517.83 374.66,518.14 374.75,518.45 374.86,518.74 374.99,519.03 375.15,519.31 375.32,519.58" fill="#FBBC05" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="384.90,521.95 384.35,522.54 383.74,523.07 383.08,523.53 382.38,523.92 381.63,524.24 380.86,524.47 380.07,524.63 379.27,524.70 378.46,524.68 377.66,524.58 376.88,524.40 376.12,524.14 375.39,523.80 374.69,523.38 374.05,522.90 373.46,522.35 372.93,521.74 372.47,521.08 375.19,519.38 375.46,519.77 375.77,520.12 376.11,520.44 376.49,520.72 376.89,520.97 377.32,521.16 377.76,521.32 378.22,521.42 378.69,521.48 379.16,521.49 379.63,521.45 380.09,521.36 380.54,521.22 380.97,521.04 381.38,520.81 381.77,520.54 382.12,520.23 382.44,519.89" fill="#34A853" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="386.63,515.93 386.67,516.31 386.69,516.69 386.70,517.07 386.69,517.45 386.66,517.83 386.61,518.20 386.54,518.58 386.45,518.95 386.34,519.32 386.22,519.68 386.08,520.03 385.92,520.38 385.75,520.71 385.55,521.04 385.35,521.36 385.12,521.67 384.88,521.97 384.63,522.25 382.28,520.06 382.43,519.90 382.57,519.72 382.70,519.54 382.82,519.36 382.93,519.17 383.04,518.97 383.13,518.77 383.21,518.56 383.28,518.35 383.35,518.14 383.40,517.92 383.44,517.70 383.47,517.48 383.48,517.26 383.49,517.04 383.49,516.82 383.47,516.60 383.45,516.37" fill="#4285F4" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<rect x="378.725" y="515.5333333333333" width="7.883333333333333" height="2.9333333333333336" rx="0.6" fill="#4285F4" stroke="none" stroke-width="2.0"/>
+<rect x="854" y="630" width="22" height="22" rx="5.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
+<polygon points="858.69,636.58 859.20,635.94 859.77,635.35 860.40,634.82 861.09,634.37 861.81,633.99 862.58,633.69 863.37,633.47 864.18,633.34 865.00,633.30 865.82,633.34 866.63,633.47 867.42,633.69 868.19,633.99 868.91,634.37 869.60,634.82 870.23,635.35 870.80,635.94 871.31,636.58 868.68,638.42 868.38,638.05 868.05,637.70 867.68,637.40 867.28,637.13 866.86,636.91 866.41,636.74 865.95,636.61 865.48,636.53 865.00,636.51 864.52,636.53 864.05,636.61 863.59,636.74 863.14,636.91 862.72,637.13 862.32,637.40 861.95,637.70 861.62,638.05 861.32,638.42" fill="#EA4335" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="858.69,645.42 858.40,644.96 858.13,644.48 857.90,643.99 857.71,643.48 857.55,642.96 857.43,642.43 857.35,641.89 857.31,641.34 857.30,640.80 857.34,640.25 857.41,639.71 857.52,639.18 857.67,638.66 857.85,638.14 858.07,637.64 858.32,637.16 858.61,636.70 858.93,636.26 861.46,638.23 861.27,638.49 861.11,638.76 860.96,639.04 860.83,639.33 860.72,639.63 860.64,639.94 860.57,640.25 860.53,640.57 860.51,640.88 860.51,641.20 860.54,641.52 860.59,641.83 860.66,642.14 860.75,642.45 860.86,642.74 860.99,643.03 861.15,643.31 861.32,643.58" fill="#FBBC05" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="870.90,645.95 870.35,646.54 869.74,647.07 869.08,647.53 868.38,647.92 867.63,648.24 866.86,648.47 866.07,648.63 865.27,648.70 864.46,648.68 863.66,648.58 862.88,648.40 862.12,648.14 861.39,647.80 860.69,647.38 860.05,646.90 859.46,646.35 858.93,645.74 858.47,645.08 861.19,643.38 861.46,643.77 861.77,644.12 862.11,644.44 862.49,644.72 862.89,644.97 863.32,645.16 863.76,645.32 864.22,645.42 864.69,645.48 865.16,645.49 865.63,645.45 866.09,645.36 866.54,645.22 866.97,645.04 867.38,644.81 867.77,644.54 868.12,644.23 868.44,643.89" fill="#34A853" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="872.63,639.93 872.67,640.31 872.69,640.69 872.70,641.07 872.69,641.45 872.66,641.83 872.61,642.20 872.54,642.58 872.45,642.95 872.34,643.32 872.22,643.68 872.08,644.03 871.92,644.38 871.75,644.71 871.55,645.04 871.35,645.36 871.12,645.67 870.88,645.97 870.63,646.25 868.28,644.06 868.43,643.90 868.57,643.72 868.70,643.54 868.82,643.36 868.93,643.17 869.04,642.97 869.13,642.77 869.21,642.56 869.28,642.35 869.35,642.14 869.40,641.92 869.44,641.70 869.47,641.48 869.48,641.26 869.49,641.04 869.49,640.82 869.47,640.60 869.45,640.37" fill="#4285F4" stroke="none" stroke-width="1.0" stroke-linejoin="round"/>
+<rect x="864.725" y="639.5333333333333" width="7.883333333333333" height="2.9333333333333336" rx="0.6" fill="#4285F4" stroke="none" stroke-width="2.0"/>
+<polyline points="220,228 220,270" fill="none" stroke="#334155" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr_334155)"/>
+<rect x="193.75" y="239.5" width="52.5" height="19.0" rx="5.0" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
+<text x="220" y="252.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10.5" font-weight="700" fill="#334155" text-anchor="middle">Browser</text>
+<polyline points="220,442 220,470" fill="none" stroke="#0D9488" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7,4" marker-end="url(#arr_0D9488)" marker-start="url(#arr_0D9488_start)"/>
+<rect x="179.25" y="446.5" width="81.5" height="19.0" rx="5.0" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.2"/>
+<text x="220" y="459.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10.5" font-weight="700" fill="#0D9488" text-anchor="middle">OIDC / OAuth2</text>
+<polyline points="406,365 492,365" fill="none" stroke="#2563EB" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr_2563EB)" marker-start="url(#arr_2563EB_start)"/>
+<rect x="412.5" y="337.5" width="73.0" height="19.0" rx="5.0" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.2"/>
+<text x="449" y="350.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10.5" font-weight="700" fill="#2563EB" text-anchor="middle">HTTPS / SSE</text>
+<polyline points="668,214 668,252 1178,252 1178,314" fill="none" stroke="#334155" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr_334155)"/>
+<rect x="879.0" y="242.5" width="102.0" height="19.0" rx="5.0" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
+<text x="930" y="255.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10.5" font-weight="700" fill="#334155" text-anchor="middle">MCP (stdio / HTTP)</text>
+<polyline points="1046,214 1046,236 612,236 612,314" fill="none" stroke="#7C3AED" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7,4" marker-end="url(#arr_7C3AED)"/>
+<rect x="769.5" y="226.5" width="101.0" height="19.0" rx="5.0" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="820" y="239.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10.5" font-weight="700" fill="#7C3AED" text-anchor="middle">A2A / Service Auth</text>
+<polyline points="732,365 750,365" fill="none" stroke="#2563EB" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr_2563EB)"/>
+<polyline points="986,365 1004,365" fill="none" stroke="#2563EB" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr_2563EB)"/>
+<polyline points="1352,365 1370,365" fill="none" stroke="#4F46E5" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr_4F46E5)" marker-start="url(#arr_4F46E5_start)"/>
+<polyline points="1178,416 1178,442" fill="none" stroke="#334155" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr_334155)"/>
+<polyline points="508,528 482,528 482,798 508,798" fill="none" stroke="#E11D48" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr_E11D48)" marker-start="url(#arr_E11D48_start)"/>
+<polyline points="910,578 910,726 660,726 660,778" fill="none" stroke="#E11D48" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr_E11D48)" marker-start="url(#arr_E11D48_start)"/>
+<rect x="743.5" y="716.5" width="103.0" height="19.0" rx="5.0" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.2"/>
+<text x="795" y="729.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10.5" font-weight="700" fill="#E11D48" text-anchor="middle">KB CRUD + Search</text>
+<polyline points="1543,416 1543,430 1724,430 1724,760 1236,760 1236,778" fill="none" stroke="#4F46E5" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr_4F46E5)" marker-start="url(#arr_4F46E5_start)"/>
+<rect x="1499.0" y="750.5" width="82.0" height="19.0" rx="5.0" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.2"/>
+<text x="1540" y="763.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10.5" font-weight="700" fill="#4F46E5" text-anchor="middle">Rust SQL Pool</text>
+<polyline points="508,642 438,642 438,1078 339,1078 339,1146" fill="none" stroke="#0D9488" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7,4" marker-end="url(#arr_0D9488)" marker-start="url(#arr_0D9488_start)"/>
+<rect x="388.75" y="1068.5" width="98.5" height="19.0" rx="5.0" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.2"/>
+<text x="438" y="1081.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10.5" font-weight="700" fill="#0D9488" text-anchor="middle">Delegated OAuth2</text>
+<polyline points="1263,578 1263,586 1400,586 1400,1064 742,1064 742,1188" fill="none" stroke="#D97706" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr_D97706)" marker-start="url(#arr_D97706_start)"/>
+<rect x="760.5" y="1054.5" width="119.0" height="19.0" rx="5.0" fill="#FFFFFF" stroke="#D97706" stroke-width="1.2"/>
+<text x="820" y="1067.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10.5" font-weight="700" fill="#D97706" text-anchor="middle">LLM / Vision / Whisper</text>
+<polyline points="1569,578 1569,586 1414,586 1414,1082 925,1082 925,1188" fill="none" stroke="#D97706" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr_D97706)" marker-start="url(#arr_D97706_start)"/>
+<rect x="990.25" y="1072.5" width="39.5" height="19.0" rx="5.0" fill="#FFFFFF" stroke="#D97706" stroke-width="1.2"/>
+<text x="1010" y="1085.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10.5" font-weight="700" fill="#D97706" text-anchor="middle">Verify</text>
+<polyline points="1316,690 1316,720 1428,720 1428,1078 1554,1078 1554,1146" fill="none" stroke="#7C3AED" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7,4" marker-end="url(#arr_7C3AED)" marker-start="url(#arr_7C3AED_start)"/>
+<rect x="1487.5" y="1068.5" width="133.0" height="19.0" rx="5.0" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="1554" y="1081.5" font-family="'Arial', 'Helvetica Neue', sans-serif" font-size="10.5" font-weight="700" fill="#7C3AED" text-anchor="middle">Read-Only SQL / NL2SQL</text>
+</svg>
